@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "tipo": "fragmentos-texto-json",
+  "fuente": "bases de datos entregadas por el usuario",
+  "datasets": {
+    "base_datos_app": {
+      "parts": [
+        "base_datos_app.part001.txt",
+        "base_datos_app.part002.txt",
+        "base_datos_app.part003.txt",
+        "base_datos_app.part004.txt",
+        "base_datos_app.part005.txt",
+        "base_datos_app.part006.txt",
+        "base_datos_app.part007.txt",
+        "base_datos_app.part008.txt",
+        "base_datos_app.part009.txt",
+        "base_datos_app.part010.txt",
+        "base_datos_app.part011.txt",
+        "base_datos_app.part012.txt",
+        "base_datos_app.part013.txt",
+        "base_datos_app.part014.txt",
+        "base_datos_app.part015.txt",
+        "base_datos_app.part016.txt",
+        "base_datos_app.part017.txt",
+        "base_datos_app.part018.txt",
+        "base_datos_app.part019.txt",
+        "base_datos_app.part020.txt",
+        "base_datos_app.part021.txt",
+        "base_datos_app.part022.txt",
+        "base_datos_app.part023.txt",
+        "base_datos_app.part024.txt",
+        "base_datos_app.part025.txt",
+        "base_datos_app.part026.txt"
+      ],
+      "length": 5621130,
+      "sha256": "54f15a52e1836cb3329b731c25064b762d0e7d45d6d28054439fd709a3795cf6"
+    },
+    "interacciones": {
+      "parts": [
+        "interacciones.part001.txt",
+        "interacciones.part002.txt",
+        "interacciones.part003.txt",
+        "interacciones.part004.txt",
+        "interacciones.part005.txt",
+        "interacciones.part006.txt",
+        "interacciones.part007.txt",
+        "interacciones.part008.txt",
+        "interacciones.part009.txt",
+        "interacciones.part010.txt",
+        "interacciones.part011.txt",
+        "interacciones.part012.txt",
+        "interacciones.part013.txt",
+        "interacciones.part014.txt",
+        "interacciones.part015.txt",
+        "interacciones.part016.txt"
+      ],
+      "length": 3406152,
+      "sha256": "666d8b442321a4a5b4e3e3065366c7c648a33adcd16c68f9437624cd23f16a27"
+    }
+  }
+}

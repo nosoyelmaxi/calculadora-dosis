@@ -1,0 +1,21 @@
+CALCULADORA DE DOSIS - INICIO EN WINDOWS
+
+1. Haz clic derecho sobre el ZIP y selecciona "Extraer todo...".
+2. Abre la carpeta que se ha extraido. Debes ver package.json e INICIAR.bat en el mismo nivel.
+3. Haz doble clic en INICIAR.bat (tambien puedes usar INICIAR.cmd).
+4. Deja abierta la ventana de comandos. La primera ejecucion necesita internet para instalar dependencias.
+5. Cuando el servidor arranque, tu navegador se abrira automaticamente.
+
+REQUISITO: Node.js LTS (20.19+, 22.12+ o 24+) desde https://nodejs.org/
+
+Si al abrir el archivo aparece un error, NO se cerrara automaticamente:
+la ventana queda esperando una tecla para que puedas leerlo y fotografiarlo.
+Si aparece el aviso de Windows SmartScreen, confirma solo si confias en el archivo.
+
+ALTERNATIVA MANUAL
+Abre una terminal CMD en la carpeta y ejecuta:
+  npm.cmd ci --no-audit --no-fund
+  npm.cmd run dev -- --host 127.0.0.1 --open
+
+IMPORTANTE: esta es una herramienta educativa; los resultados de
+las bases farmacologicas y calculos no estan validados clinicamente.

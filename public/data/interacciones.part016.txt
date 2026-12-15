@@ -1,0 +1,1800 @@
+dochtml/ft/81968/FT_81968.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Ritonavir",
+      "farmaco_b": "Voriconazol",
+      "menciones": [
+        {
+          "segun_ficha_de": "Voriconazol",
+          "extracto": "Ritonavir (inhibidor de la proteasa)\n[inductor potente del CYP450;\nCmax y ritonavir ↔\nCmax voriconazol ↓ 66%",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/02212025/FT_02212025.html"
+        },
+        {
+          "segun_ficha_de": "Ritonavir",
+          "extracto": "Voriconazol\n200/12 h 400/12 h ↓82 % ↓66%\nEl uso concomitante de ritonavir dosificado como agente antirretroviral y voriconazol está contraindicado debido a la reducción de las concentraciones de voriconazol (ver sección 4.3). Debe evitarse la coadministración de voriconazol y ritonavir dosificado como potenciador farmacocinético a menos que una valoración del beneficio / riesgo para el paciente justifique el uso de voriconazol.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/96016005/FT_96016005.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Ritonavir",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Ritonavir",
+          "extracto": "Warfarina\nS-warfarina\nS-warfarina\nR-warfarina",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/96016005/FT_96016005.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Ritonavir",
+      "farmaco_b": "Zidovudina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Ritonavir",
+          "extracto": "Zidovudina\n200/8 h 300/6 h Zidovudina ↓25% ND\n200/8 h 300/6 h Zidovudina ↓25% ND\nRitonavir puede inducir la glucuronidación de zidovudina, resultando en un ligero descenso de los niveles de zidovudina. No debería ser necesario realizar modificaciones en la dosis.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/96016005/FT_96016005.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Ritonavir",
+      "farmaco_b": "Zolpidem",
+      "menciones": [
+        {
+          "segun_ficha_de": "Ritonavir",
+          "extracto": "Zolpidem\n5 200,4 dosis ↑28% ↑22%\nZolpidem y ritonavir pueden coadministrarse con una monitorización cuidadosa de un excesivo efecto sedante.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/96016005/FT_96016005.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Ritonavir",
+      "farmaco_b": "Zopiclona",
+      "menciones": [
+        {
+          "segun_ficha_de": "Zopiclona",
+          "extracto": "…za por la isoenzima (CYP) 3A4 del citocromo P450 (ver sección 5.2), los niveles plasmáticos de zopiclona pueden aumentar cuando se administra conjuntamente con inhibidores del CYP3A4, como la eritromicina, claritromicina, ketoconazol, itraconazol, y ritonavir. Puede requerirse una reducción de la dosis de zopiclona cuando se administra junto con inhibidores del CYP3A4. De forma inversa, los niveles plasmáticos de zopiclona pueden descender cuando se administra conjuntamente con inductores del CYP3A4, com…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/58538/FT_58538.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Rivaroxaban",
+      "farmaco_b": "Sugammadex",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sugammadex",
+          "extracto": "En experimentos in vitro se observó una interacción farmacodinámica (prolongación del tiempo parcial de tromboplastina activada [aPTT] y del tiempo de protrombina [PT]) con antagonistas de la vitamina K, heparina no fraccionada, heparinoides de bajo peso molecular, rivaroxaban y dabigatran (ver sección 4.4).",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/08466001/FT_08466001.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Rivaroxaban",
+      "farmaco_b": "Voriconazol",
+      "menciones": [
+        {
+          "segun_ficha_de": "Rivaroxaban",
+          "extracto": "… efectos farmacodinámicos, lo que puede aumentar del riesgo de hemorragia. Por lo tanto, no se recomienda el uso de rivaroxabán en los pacientes que reciban tratamiento sistémico concomitante con antimicóticos azólicos como ketoconazol, itraconazol, voriconazol y posaconazol o con inhibidores de la proteasa del VIH. Estos principios activos son inhibidores potentes del CYP3A4 y de la P-gp (ver sección 4.4).",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/89320/FT_89320.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Rivaroxaban",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Rivaroxaban",
+          "extracto": "Warfarina\nLos cambios de tratamiento con warfarina (INR de 2,0 a 3,0), un antagonista de la vitamina K, a rivaroxabán (20 mg) o de rivaroxabán (20 mg) a warfarina (INR de 2,0 a 3,0) aumentaron el tiempo de protrombina/INR (Neoplastin) de forma importante (pueden observarse valores individuales del INR de hasta 12), mientras que los efectos sobre el TTPa, la inhibición de la actividad del factor Xa y el potencial de trombina endógena (PTE) fueron aditivos.\nLos cambios de tratamiento con warfarina (INR de 2,0 a 3,0), un antagonista de la vitamina K, a rivaroxabán (20 mg) o de rivaroxabán (20 mg) a warfarina (INR de 2,0 a 3,0) aumentaron el tiempo de protrombina/INR (Neoplastin) de forma importante (pueden observarse valores individuales del INR de hasta 12), mientras que los efectos sobre el TTPa, la inhibición de la actividad del factor Xa y el potencial de trombina endógena (PTE) fueron aditivos.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/89320/FT_89320.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Rocuronio",
+      "farmaco_b": "Sugammadex",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sugammadex",
+          "extracto": "Teóricamente, la administración de ciertos medicamentos después del tratamiento con sugammadex, puede producir un desplazamiento del rocuronio o el vecuronio del complejo de sugammadex y en consecuencia, se puede observar una reaparición del bloqueo neuromuscular. En esta situación, se debe administrar al paciente ventilación mecánica. Se debe suspender la administración del medicamento qu…\n…la administración concomitante con toremifeno, que posee una afinidad de unión relativamente alta por el sugammadex y para el cual pueden estar presentes concentraciones plasmáticas relativamente elevadas, se puede producir cierto desplazamiento del rocuronio o vecuronio del complejo con sugammadex. Los médicos deben de ser conscientes de que la recuperación del ratio T4/T1 a 0,9 se puede por tanto retrasar en pacientes que han recibido toremifeno en el mismo día de la intervención quirúrgica.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/08466001/FT_08466001.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Rocuronio",
+      "farmaco_b": "Suxametonio",
+      "menciones": [
+        {
+          "segun_ficha_de": "Rocuronio",
+          "extracto": "- Tras la intubación con suxametonio (ver sección 4.4)\n- El uso concomitante prolongado de corticosteroides y Rocuronio en la Unidad de Cuidados Intensivos puede dar lugar a la duración prolongada del bloqueo neuromuscular o miopatía (ver las secciones 4.4 y 4.8)\nSuxametonio, administrado después de bromuro de rocuronio puede potenciar o atenuar el efecto bloqueante neuromuscular de Rocuronio B. Braun 10 mg/ml.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/70315/FT_70315.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Rocuronio",
+      "farmaco_b": "Tiamina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Rocuronio",
+          "extracto": "- diuréticos, tiamina, fármacos inhibidores de la monoaminoxidasa (IMAOs), quinidina y su isómero quinina, protamina, bloqueantes adrenérgicos, sales de magnesio, bloqueantes de los canales calcio, sales de litio, anestésicos locales (lidocaína i.v., bupivacaína epidural) y la administración aguda de fenitoína o de ß-bloqueantes.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/70315/FT_70315.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Rocuronio",
+      "farmaco_b": "Tiopental",
+      "menciones": [
+        {
+          "segun_ficha_de": "Rocuronio",
+          "extracto": "- Altas dosis de: tiopental, metohexital, ketamina, fentanilo, gammahidroxibutirato, etomidato y propofol.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/70315/FT_70315.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Rosuvastatina",
+      "farmaco_b": "Ruxolitinib",
+      "menciones": [
+        {
+          "segun_ficha_de": "Ruxolitinib",
+          "extracto": "Ruxolitinib puede inhibir la glicoproteína P y la proteína de resistencia del cáncer de mama (BCRP) en el intestino. Esto puede causar un aumento en la exposición sistémica de los sustratos de estos transportadores, como dabigatran etexilato, ciclosporina, rosuvastatina y potencialmente de digoxina. Se aconseja la monitorización de los niveles del fármaco (TDM del inglés «Therapeutic drug monitoring») o el control clínico de la sustancia afectada.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/112773015/FT_112773015.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Rosuvastatina",
+      "farmaco_b": "Teriflunomida",
+      "menciones": [
+        {
+          "segun_ficha_de": "Teriflunomida",
+          "extracto": "Hubo un incremento de la Cmáx y el AUC medios de la rosuvastatina (2,65 y 2,51 veces respectivamente) tras la administración de dosis repetidas de teriflunomida. No obstante, no hubo un impacto aparente de este aumento en la exposición de rosuvastatina en plasma en la actividad de la HMG-CoA reductasa. Para rosuva…",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/88843/FT_88843.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Rosuvastatina",
+      "farmaco_b": "Ticagrelor",
+      "menciones": [
+        {
+          "segun_ficha_de": "Rosuvastatina",
+          "extracto": "Ticagrelor: Ticagrelor puede causar insuficiencia renal y puede afectar la excreción renal de rosuvastatina, aumentando el riesgo de acumulación de rosuvastatina. En algunos casos, la coadministración de ticagrelor y rosuvastatina dio lugar a una disminución de la función renal, aumento del nivel de CPK y rabdomiólisis. Se recomienda controlar la función renal y la CPK mientras se toma ticagrelor y rosuvastatina de forma concomitante.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/82061/FT_82061.html"
+        },
+        {
+          "segun_ficha_de": "Ticagrelor",
+          "extracto": "Rosuvastatina\nTicagrelor podría afectar a la excreción renal de rosuvastatina, aumentando el riesgo de acumulación de rosuvastatina. Aunque no se conoce el mecanismo exacto, en algunos casos, el uso concomitante de ticagrelor y rosuvastatina condujo a una disminución de la función renal, incremento de los niveles de CPK y rabdomiolisis.\nTicagrelor podría afectar a la excreción renal de rosuvastatina, aumentando el riesgo de acumulación de rosuvastatina. Aunque no se conoce el mecanismo exacto, en algunos casos, el uso concomitante de ticagrelor y rosuvastatina condujo a una disminución de la función renal, incremento de los niveles de CPK y rabdomiolisis.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/110655009/FT_110655009.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Rosuvastatina",
+      "farmaco_b": "Upadacitinib",
+      "menciones": [
+        {
+          "segun_ficha_de": "Upadacitinib",
+          "extracto": "…a a midazolam (sustrato sensible del CYP3A) (reducción del 24-26% en el AUC y la Cmáx de midazolam), lo que indica que upadacitinib 30 mg o 45 mg una vez al día puede tener un leve efecto de inducción sobre el CYP3A. En un estudio clínico, el AUC de rosuvastatina y atorvastatina se redujo en un 33% y un 23%, respectivamente, y la Cmáx de rosuvastatina se redujo en un 23% tras la administración de varias dosis de 30 mg de upadacitinib una vez al día a sujetos sanos. Upadacitinib no tuvo ningún efecto relevant…",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1191404001/FT_1191404001.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Rosuvastatina",
+      "farmaco_b": "Velpatasvir",
+      "menciones": [
+        {
+          "segun_ficha_de": "Rosuvastatina",
+          "extracto": "Velpatasvir 100 mg, 1 vez al día\n10 mg, dosis única",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/82061/FT_82061.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Rosuvastatina",
+      "farmaco_b": "Verapamilo",
+      "menciones": [
+        {
+          "segun_ficha_de": "Verapamilo",
+          "extracto": "Fluvastatina, pravastatina y rosuvastatina no son metabolizadas por CYP3A4 y es menos probable que interactúen con verapamilo.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/39784/FT_39784.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Rosuvastatina",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Rosuvastatina",
+          "extracto": "Antagonistas de la vitamina K: como con otros inhibidores de la HMG-CoA reductasa, el inicio del tratamiento o la escalada de la dosis con rosuvastatina en pacientes tratados de forma concomitante con antagonistas de la vitamina K (p.ej. warfarina u otros anticoagulantes cumarínicos) puede dar lugar a incrementos del Índice Normalizado Internacional (INR). La interrupción del tratamiento o la disminución de la dosis de rosuvastatina pueden resultar en una disminución del INR. En tales casos, …",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/82061/FT_82061.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Rupatadina",
+      "farmaco_b": "Voriconazol",
+      "menciones": [
+        {
+          "segun_ficha_de": "Rupatadina",
+          "extracto": "La administración concomitante con inhibidores potentes del CYP3A4 (por ejemplo, itraconazol, ketoconazol, voriconazol, posaconazol, inhibidores de la proteasa del VIH, claritromicina, nefazodona) debe ser evitada, y la administración concomitante con inhibidores moderados del CYP3A4 (eritromicina, fluconazol, diltiazem) debe ser utilizada con precaución.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/80877/FT_80877.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Ruxolitinib",
+      "farmaco_b": "Voriconazol",
+      "menciones": [
+        {
+          "segun_ficha_de": "Ruxolitinib",
+          "extracto": "Inhibidores potentes de CYP3A4 (tales como, entre otros, boceprevir, claritromicina, indinavir, itraconazol, ketoconazol, lopinavir/ritonavir, ritonavir, mibefradil, nefazodona, nelfinavir, posaconazol, saquinavir, telaprevir, telitromicina, voriconazol)",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/112773015/FT_112773015.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Selexipag",
+      "farmaco_b": "Teriflunomida",
+      "menciones": [
+        {
+          "segun_ficha_de": "Selexipag",
+          "extracto": "…s de la dosis de carga y la dosis de mantenimiento, respectivamente. La frecuencia de administración de Uptravi debe reducirse a una vez al día cuando se administre de modo conjunto con inhibidores moderados de CYP2C8 (como clopidogrel, deferasirox, teriflunomida). La frecuencia de administración de Uptravi debe volver a ser dos veces al día, una vez que se finalice la administración conjunta con un inhibidor moderado de CYP2C8 (ver sección 4.2).",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1151083007/FT_1151083007.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Selexipag",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Selexipag",
+          "extracto": "La farmacocinética de selexipag y su metabolito activo no se ve afectada por la warfarina.\n…administró junto con anticoagulantes (como la heparina o anticoagulantes de tipo cumarina) o inhibidores de la agregación plaquetaria. En un estudio realizado en sujetos sanos, selexipag (400 microgramos dos veces al día) no alteró la exposición a S-warfarina (sustrato de CYP2C9) o R-warfarina (sustrato de CYP3A4) tras la administración de una única dosis de 20 mg de warfarina. Selexipag no alteró el efecto farmacodinámico de la warfarina sobre el índice internacional normalizado (INR).",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1151083007/FT_1151083007.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Semaglutida",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Semaglutida",
+          "extracto": "Warfarina y otros derivados de la cumarina\nSemaglutida no modificó la exposición general ni la Cmáx de los enantiómeros R y S de warfarina tras la administración de una dosis única de warfarina (25 mg); asimismo, los efectos farmacodinámicos de warfarina, determinados por el Índice Internacional Normalizado (INR, por sus siglas en inglés), no se vieron afectados de una forma clínicamente significativa. No obstante, se han notificado casos de INR disminuido durante el uso concomitante de acenocumarol y semaglutida. Se recomienda un control frecuente del INR al inicio del tratamiento con semaglutida en pacientes tratados con warfarina u otros derivados de la cumarina.\nSemaglutida no modificó la exposición general ni la Cmáx de los enantiómeros R y S de warfarina tras la administración de una dosis única de warfarina (25 mg); asimismo, los efectos farmacodinámicos de warfarina, determinados por el Índice Internacional Normalizado (INR, por sus siglas en inglés), no se vieron afectados de una forma clínicamen…",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/117251002/FT_117251002.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sertralina",
+      "farmaco_b": "Tenofovir alafenamida",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tenofovir alafenamida",
+          "extracto": "Sertralina\n(50 mg por vía oral, d.u.)\nVemlidy ni de sertralina.\nSertralina",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1161154001/FT_1161154001.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sertralina",
+      "farmaco_b": "Tetrabenazina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tetrabenazina",
+          "extracto": "… e in vivo indican que los metabolitos de la tetrabenazina, α-DTBZ y β-DTBZ son sustratos del CYP2D6. Se debe tener precaución cuando se administre un inhibidor de CYP2D6 (como fluoxetina, paroxetina, quinidina, duloxetina, terbinafina, amiodarona o sertralina) a un paciente que ya está recibiendo una dosis estable de tetrabenazina y se debe considerar la reducción de la dosis de tetrabenazina. No se ha evaluado el efecto de inhibidores de CYP2D6 moderados o débiles, como duloxetina, terbinafina, amiodaro…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/70142/FT_70142.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sertralina",
+      "farmaco_b": "Ticagrelor",
+      "menciones": [
+        {
+          "segun_ficha_de": "Ticagrelor",
+          "extracto": "Debido a las notificaciones de anomalías hemorrágicas cutáneas con ISRS (por ejemplo, paroxetina, sertralina y citalopram) se recomienda precaución al administrar ISRS con ticagrelor, debido a que esto puede aumentar el riesgo de hemorragia.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/110655009/FT_110655009.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sertralina",
+      "farmaco_b": "Tramadol",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tramadol",
+          "extracto": "Otros medicamentos conocidos como inhibidores de la CYP34A, tales como ketoconazol, eritromicina, ritonavir, quinidina, paroxetina, fluoxetina, sertralina, amitriptilina e isoniacida pueden inhibir el metabolismo de tramadol (N-desmetilación) y probablemente también el metabolismo del metabolito activo O-desmetilado. No se ha estudiado la importancia clínica de este tipo de interacción (ver sección 4.8).",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/59086/FT_59086.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sertralina",
+      "farmaco_b": "Verapamilo",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sertralina",
+          "extracto": "…ol, voriconazol, claritromicina, telitromicina y nefazodona, dé lugar incluso a incrementos superiores en la exposición de sertralina. Esto también concierne a inhibidores moderados del CYP3A4, como por ejemplo, aprepitant, eritromicina, fluconazol, verapamilo y diltiazem. La ingesta de inhibidores potentes del CYP3A4 se debe evitar durante el tratamiento con sertralina.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/59718/FT_59718.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sertralina",
+      "farmaco_b": "Voriconazol",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sertralina",
+          "extracto": "De acuerdo al estudio de interacción con zumo de pomelo, no se puede excluir que la administración concomitante de sertralina e inhibidores potentes del CYP3A4, como por ejemplo, inhibidores de la proteasa, ketoconazol, itraconazol, posaconazol, voriconazol, claritromicina, telitromicina y nefazodona, dé lugar incluso a incrementos superiores en la exposición de sertralina. Esto también concierne a inhibidores moderados del CYP3A4, como por ejemplo, aprepitant, eritromicina, fluconazol, verapamilo y di…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/59718/FT_59718.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sertralina",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sertralina",
+          "extracto": "Warfarina\nLa administración conjunta de 200 mg de sertralina al día con warfarina produjo un pequeño incremento, aunque estadísticamente significativo, del tiempo de protrombina, que puede, en algunos casos raros, alterar el valor de INR.\nLa administración conjunta de 200 mg de sertralina al día con warfarina produjo un pequeño incremento, aunque estadísticamente significativo, del tiempo de protrombina, que puede, en algunos casos raros, alterar el valor de INR.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/59718/FT_59718.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sertralina",
+      "farmaco_b": "Zolpidem",
+      "menciones": [
+        {
+          "segun_ficha_de": "Zolpidem",
+          "extracto": "…da la alteración de la capacidad para conducir (ver secciones 4.4 y 4.7). Asimismo, se han notificado casos aislados de alucinaciones visuales en pacientes tratados con zolpidem junto con antidepresivos, incluidos bupropión, desipramina, fluoxetina, sertralina y venlafaxina.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/65400/FT_65400.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sevelamer",
+      "farmaco_b": "Tacrolimus",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sevelamer",
+          "extracto": "Ciclosporina, micofenolato de mofetilo y tacrolimus en pacientes sometidos a transplante\nSe han notificado niveles reducidos de ciclosporina, micofenolato mofetilo y tacrolimus en pacientes sometidos a transplante cuando se han administrado junto con hidrocloruro de sevelámero sin ninguna consecuencia clínica (por ejemplo, rechazo del injerto). No se puede excluir la posibilidad de interacciones y se debe considerar una mo…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/81427/FT_81427.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sevelamer",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sevelamer",
+          "extracto": "Digoxina, warfarina, enalapril o metoprolol\nEn estudios de interacciones en voluntarios sanos, el hidrocloruro de sevelámero, que contiene la misma parte activa que el carbonato de sevelámero, no tuvo ningún efecto en la biodisponibilidad de digoxina, warfarina, enalaprilo o metoprolol.\nEn estudios de interacciones en voluntarios sanos, el hidrocloruro de sevelámero, que contiene la misma parte activa que el carbonato de sevelámero, no tuvo ningún efecto en la biodisponibilidad de digoxina, warfarina, enalaprilo o metoprolol.",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/81427/FT_81427.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sevoflurano liq",
+      "farmaco_b": "Vecuronio",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sevoflurano liq",
+          "extracto": "…nsidad y duración del bloqueo neuromuscular producido por los relajantes musculares no despolarizantes. Cuando se administra para suplementar la anestesia con alfentanilo-N2O, el sevoflurano potencia el bloqueo neuromuscular inducido con pancuronio, vecuronio o atracurio. El ajuste de dosis para estos relajantes musculares cuando se administran con sevoflurano, son similares a los requeridos con isoflurano. No se ha estudiado el efecto de sevoflurano administrado con succinilcolina y la duración del bloq…\nEntre los fármacos no-despolarizantes se han estudiado las interacciones con vecuronio, pancuronio y atracurio. En ausencia de protocolos específicos: (1) no reducir la dosis de los relajantes musculares no despolarizantes para intubación endotraqueal y (2) durante el mantenimiento de la anestesia, es probable que haya que reducir la …",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/72200/FT_72200.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sevoflurano liq",
+      "farmaco_b": "Verapamilo",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sevoflurano liq",
+          "extracto": "Verapamilo\nSe ha observado un deterioro atrioventricular de la conducción al administrar verapamilo y sevoflurano de forma simultánea.\nSe ha observado un deterioro atrioventricular de la conducción al administrar verapamilo y sevoflurano de forma simultánea.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/72200/FT_72200.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sildenafil",
+      "farmaco_b": "Teofilina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sildenafil",
+          "extracto": "No se dispone de datos sobre la interacción de sildenafilo e inhibidores no específicos de la fosfodiesterasa como teofilina o dipiridamol.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/81411/FT_81411.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sildenafil",
+      "farmaco_b": "Valsartan",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sildenafil",
+          "extracto": "La adición de una dosis única de sildenafilo a sacubitrilo/valsartán en estado estacionario en pacientes con hipertensión se asoció con una reducción significativamente mayor de la presión arterial en comparación con la administración de sacubitrilo/valsartán solo. Por lo tanto, se debe tener precaución cuando se inicie el tratamiento con sildenafilo en pacientes tratados con sacubitrilo/valsartán.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/81411/FT_81411.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sildenafil",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sildenafil",
+          "extracto": "No se han observado interacciones significativas cuando se administró sildenafilo (50 mg) concomitantemente con tolbutamida (250 mg) o warfarina (40 mg), metabolizándose ambos por el CYP2C9.",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/81411/FT_81411.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Simvastatina",
+      "farmaco_b": "Tamsulosina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tamsulosina",
+          "extracto": "In vitro, la fracción libre de tamsulosina en plasma humano, no se ve modificada por diazepam, propranolol, triclormetiazida, clormadinona, amitriptilina, diclofenaco, glibenclamida, simvastatina ni warfarina. Tampoco la tamsulosina modifica las fracciones libres de diazepam, propranolol, triclormetiazida ni clormadinona.",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/66678/FT_66678.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Simvastatina",
+      "farmaco_b": "Teriflunomida",
+      "menciones": [
+        {
+          "segun_ficha_de": "Teriflunomida",
+          "extracto": "… para la administración conjunta con teriflunomida. Para otros sustratos de BCRP (por ejemplo, metotrexato, topotecano, sulfasalazina, daunorubicina, doxorubicina) y la familia OATP, especialmente los inhibidores de la HMG-Co reductasa (por ejemplo, simvastatina, atorvastatina, pravastatina, metotrexato, nateglinida, repaglinida, rifampicina), la administración conjunta de teriflunomida también se debe realizar con precaución. Se debe monitorizar a los pacientes estrechamente por si se observaran signos y s…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/88843/FT_88843.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Simvastatina",
+      "farmaco_b": "Ticagrelor",
+      "menciones": [
+        {
+          "segun_ficha_de": "Ticagrelor",
+          "extracto": "- Simvastatina - La administración concomitante de ticagrelor y simvastatina aumentó la Cmáx de la simvastatina en un 81% y el AUC en un 56%, y también aumentó la Cmáx del ácido de simvastatina en un 64% y el AUC en un 52%, con algunos casos individuales en los qu…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/110655009/FT_110655009.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Simvastatina",
+      "farmaco_b": "Tocilizumab",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tocilizumab",
+          "extracto": "Una semana después de la administración de una dosis única de tocilizumab, en un ensayo realizado en pacientes con AR, los niveles de simvastatina (CYP3A4) disminuyeron en un 57 %, a niveles similares o ligeramente superiores a los observados en sujetos sanos.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1241896007/FT_1241896007.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Simvastatina",
+      "farmaco_b": "Verapamilo",
+      "menciones": [
+        {
+          "segun_ficha_de": "Verapamilo",
+          "extracto": "Simvastatina\n? AUC de simvastatina (? 2,6 veces), Cmax (? 4,6 veces)\n? AUC de simvastatina (? 2,6 veces), Cmax (? 4,6 veces)\nAgonistas de receptores de serotonina",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/39784/FT_39784.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Simvastatina",
+      "farmaco_b": "Vildagliptina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Vildagliptina",
+          "extracto": "Combinación con amlodipino, ramipril, valsartán o simvastatina\nSe han realizado ensayos clínicos de interacciones farmacológicas con amlodipino, ramipril, valsartán y simvastatina en sujetos sanos. En estos ensayos no se han observado interacciones farmacocinéticas relevantes tras la administración concomitante de vildagliptina.",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/07414005/FT_07414005.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Simvastatina",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Warfarina",
+          "extracto": "…icos (amiodarona), antibacterianos (ciprofloxacina, claritromicina, eritromicina, norfloxacino, ofloxacino, perfloxacina, cloranfenicol), antiulcerosos (cimetidina, omeprazol, ranitidina), cisaprida, disulfiram, estatinas (fluvastatina, lovastatina, simvastatina), fluconazol, fluorouracilo, fluoxetina, fluvoxamina, interferon alfa y beta, isoniazida, itraconazol, lornoxicam, metronidazol, saquinavir, tamoxifeno, viloxazina, virus gripales inactivos.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/63062/FT_63062.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sirolimus",
+      "farmaco_b": "Sulfametoxazol",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sirolimus",
+          "extracto": "No se han observado interacciones farmacocinéticas clínicamente significativas entre sirolimus y ninguna de las siguientes sustancias: aciclovir, atorvastatina, digoxina, glibenclamida, metilprednisolona, nifedipino, prednisolona y trimetoprim/sulfametoxazol.",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/01171013/FT_01171013.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sirolimus",
+      "farmaco_b": "Tacrolimus",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tacrolimus",
+          "extracto": "en mamíferos (mTOR, por sus siglas en inglés) (por ej., sirólimus, everólimus) puede aumentar el",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/71673/FT_71673.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sirolimus",
+      "farmaco_b": "Venetoclax",
+      "menciones": [
+        {
+          "segun_ficha_de": "Venetoclax",
+          "extracto": "…l 35% en la Cmáx de la digoxina y un aumento del 9% en la AUC de la digoxina. Se debe evitar la administración concomitante de venetoclax con sustratos de la gp-P, la BCRP con un índice terapéutico estrecho (p. ej., digoxina, dabigatrán, everolimus, sirolimus).",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/161138005/FT_161138005.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sirolimus",
+      "farmaco_b": "Verapamilo",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sirolimus",
+          "extracto": "Verapamilo (inhibidor de CYP3A4)\nLa administración de múltiples dosis de verapamilo y sirolimus solución oral afectó significativamente la tasa y el grado de absorción de ambos medicamentos. Los valores de Cmax, tmax y el AUC de sirolimus en sangre total aumentaron en 2,3; 1,1 y 2,2 veces, respectivamente. Tanto la Cmax como el AUC de verapamilo S-(-) en plasma aumentaron 1,5 veces y la tmax disminuyó un 24%. Los niveles de sirolimus deben ser monitorizados y deben considerarse reducciones adecuadas de dosis en ambos medicamentos.\nLa administración de múltiples dosis de verapamilo y sirolimus solución oral afectó significativamente la tasa y el grado de absorción de ambos medicamentos. Los valores de Cmax, tmax y el AUC de sirolimus en sangre total aumentaron en 2,3; 1,1 y 2,2 veces, respectivamente. Tanto la Cmax como el AUC…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/01171013/FT_01171013.html"
+        },
+        {
+          "segun_ficha_de": "Verapamilo",
+          "extracto": "Sirolimus\n? AUC (? 2,2 veces) de sirolimus; ? AUC (? 1,5 veces) de verapamilo-S\n? AUC (? 2,2 veces) de sirolimus; ? AUC (? 1,5 veces) de verapamilo-S",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/39784/FT_39784.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sirolimus",
+      "farmaco_b": "Voriconazol",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sirolimus",
+          "extracto": "… la glicoproteína P (gp P), situada en el intestino delgado. Por tanto, la absorción y posterior eliminación de sirolimus pueden estar influenciadas por las sustancias que afectan a estas proteínas. Los inhibidores de CYP3A4 (tales como ketoconazol, voriconazol, itraconazol, telitromicina o claritromicina) disminuyen el metabolismo de sirolimus e incrementan los niveles de sirolimus. Los inductores de CYP3A4 (tales como rifampicina o rifabutina) incrementan el metabolismo de sirolimus y disminuyen los nive…\nVoriconazol (inhibidor de CYP3A4)\nSe ha notificado que la administración concomitante de sirolimus (una única dosis de 2 mg) con la administración de múltiples dosis de voriconazol oral (400 mg cada 12 horas durante el día 1, y después 100 mg cada 12 horas durante 8 días) en sujetos sanos, incrementa la Cmáx y el AUC de sirolimus entre 7 y 11 veces, respectivamente. No se recomienda la administración concomitante de sirolimus y voriconazol (ver sección 4.4).",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/01171013/FT_01171013.html"
+        },
+        {
+          "segun_ficha_de": "Voriconazol",
+          "extracto": "Sirolimus (dosis única de\n2 mg)\npublicado, Cmax sirolimus ↑\n6,6 veces",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/02212025/FT_02212025.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sodio cloruro",
+      "farmaco_b": "Terlipresina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sodio cloruro",
+          "extracto": "- Análogos de la vasopresina (p. ej.: desmopresina, oxitocina, vasopresina, terlipresina)",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/60916/FT_60916.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sodio cloruro",
+      "farmaco_b": "Vincristina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sodio cloruro",
+          "extracto": "- Medicamentos que estimulan la liberación de vasopresina (p. ej.: clorpropamida, clofibrato, carbamazepina, vincristina, inhibidores selectivos de la recaptación de serotonina, 3,4-metilendioxi-N-metanfetamina, ifosfamida, antipsicóticos, narcóticos)",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/60916/FT_60916.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sofosbuvir",
+      "farmaco_b": "Tenofovir alafenamida",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tenofovir alafenamida",
+          "extracto": "Sofosbuvir (400 mg por vía\noral, u.v.d.)\n↔ Sofosbuvir\n↔ GS-331007",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1161154001/FT_1161154001.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sofosbuvir",
+      "farmaco_b": "Tenofovir disoproxil",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tenofovir disoproxil",
+          "extracto": "Ledipasvir/Sofosbuvir (90 mg/400 mg c/24 h)\n+\nSofosbuvir: AUC: ↔ Cmax: ↔\nGS-3310072: AUC: ↔ Cmax: ↔",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/83226/FT_83226.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sorafenib",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sorafenib",
+          "extracto": "Adicionalmente, el tratamiento concomitante de sorafenib y warfarina, un sustrato de CYP2C9, no dio lugar a cambios en el TP-INR medio, en comparación con el placebo. Por lo tanto, podría esperarse un riesgo bajo de inhibición clínicamente significativa in vivo de CYP2C9 por sorafenib. Sin embargo, es necesario controlar regularmente el INR de pacientes que toman warfarina o fenprocumona (ver sección 4.4).",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/06342001/FT_06342001.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sugammadex",
+      "farmaco_b": "Vecuronio",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sugammadex",
+          "extracto": "Teóricamente, la administración de ciertos medicamentos después del tratamiento con sugammadex, puede producir un desplazamiento del rocuronio o el vecuronio del complejo de sugammadex y en consecuencia, se puede observar una reaparición del bloqueo neuromuscular. En esta situación, se debe administrar al paciente ventilación mecánica. Se debe suspender la administración del medicamento que causa el desp…\n…ación concomitante con toremifeno, que posee una afinidad de unión relativamente alta por el sugammadex y para el cual pueden estar presentes concentraciones plasmáticas relativamente elevadas, se puede producir cierto desplazamiento del rocuronio o vecuronio del complejo con sugammadex. Los médicos deben de ser conscientes de que la recuperación del ratio T4/T1 a 0,9 se puede por tanto retrasar en pacientes que han recibido toremifeno en el mismo día de la intervención quirúrgica.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/08466001/FT_08466001.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sulfametoxazol",
+      "farmaco_b": "Tacrolimus",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tacrolimus",
+          "extracto": "sulfametoxazol +\ntrimetoprima, AINE,\nsérico, como trimetoprima y cotrimoxazol (trimetoprima/sulfametoxazol), ya que se sabe que",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/71673/FT_71673.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sulfametoxazol",
+      "farmaco_b": "Terbinafina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Terbinafina",
+          "extracto": "No se observó efecto de la terbinafina sobre la farmacocinética del fluconazol. Además no hubo interacción clínicamente relevante entre terbinafina y los medicamentos concomitantes potenciales, cotrimoxazol (trimetoprim y sulfametoxazol), zidovudina o teofilina.",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/68185/FT_68185.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sulfametoxazol",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Warfarina",
+          "extracto": "- Sulfametoxazol, puede producir un aumento del tiempo de protrombina, con riesgo de hemorragia, por posible alteración del receptor de warfarina, aumentando su sensibilidad.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/63062/FT_63062.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sulfasalazina",
+      "farmaco_b": "Teriflunomida",
+      "menciones": [
+        {
+          "segun_ficha_de": "Teriflunomida",
+          "extracto": "…osuvastatina en plasma en la actividad de la HMG-CoA reductasa. Para rosuvastatina, se recomendó una reducción de la dosis del 50% para la administración conjunta con teriflunomida. Para otros sustratos de BCRP (por ejemplo, metotrexato, topotecano, sulfasalazina, daunorubicina, doxorubicina) y la familia OATP, especialmente los inhibidores de la HMG-Co reductasa (por ejemplo, simvastatina, atorvastatina, pravastatina, metotrexato, nateglinida, repaglinida, rifampicina), la administración conjunta de teriflu…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/88843/FT_88843.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sulpirida",
+      "farmaco_b": "Verapamilo",
+      "menciones": [
+        {
+          "segun_ficha_de": "Sulpirida",
+          "extracto": "- Medicamentos que inducen bradicardia tales como beta bloqueantes, bloqueantes de los canales de calcio inductores de bradicardia tales como diltiazem y verapamilo, clonidina, guanfacina; digitálicos.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/48558/FT_48558.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Sunitinib",
+      "farmaco_b": "Voriconazol",
+      "menciones": [
+        {
+          "segun_ficha_de": "Voriconazol",
+          "extracto": "nilotinib, sunitinib, ibrutinib,\nribociclib)",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/02212025/FT_02212025.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Suxametonio",
+      "farmaco_b": "Vancomicina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Suxametonio",
+          "extracto": "El efecto de los relajantes musculares se ve potenciado por los aminoglucósidos como dibekacina, kanamicina, neomicina, ribostamicina y estreptomicina. El efecto de suxametonio también se ve potenciado por vancomicina, azlocilina, clindamicina, colistina, piperacilina y polimixina B.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/84088/FT_84088.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Suxametonio",
+      "farmaco_b": "Verapamilo",
+      "menciones": [
+        {
+          "segun_ficha_de": "Suxametonio",
+          "extracto": "Lidocaína, procaína, procainamida, cloroprocaína, cocaína, quinidina y verapamilo potencian el efecto relajante muscular.\nNifedipina y verapamilo potencian el efecto de los relajantes musculares no despolarizantes. Se han notificado casos de hipotensión, depresión miocárdica e hiperpotasemia con el uso intravenoso de dantroleno y verapamilo.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/84088/FT_84088.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tacrolimus",
+      "farmaco_b": "Tamoxifeno",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tacrolimus",
+          "extracto": "quinidina, tamoxifeno\nPueden aumentar las",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/71673/FT_71673.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tacrolimus",
+      "farmaco_b": "Telmisartan",
+      "menciones": [
+        {
+          "segun_ficha_de": "Telmisartan",
+          "extracto": "…ticos ahorradores de potasio, inhibidores de la ECA, bloqueantes de los receptores de la angiotensina II, medicamentos antiinflamatorios no esteroideos [AINE, incluyendo inhibidores selectivos de la COX-2], heparina, inmunosupresores [ciclosporina o tacrólimus] y trimetoprima).",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/98090002/FT_98090002.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tacrolimus",
+      "farmaco_b": "Tenofovir disoproxil",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tenofovir disoproxil",
+          "extracto": "Dado que tacrolimus puede afectar a la función renal, se recomienda realizar un cuidadoso seguimiento cuando se administre de forma concomitante con tenofovir disoproxilo.\nNo hubo interacciones farmacocinéticas clínicamente significativas cuando se administró tenofovir disoproxilo de forma concomitante con emtricitabina, lamivudina, indinavir, efavirenz, nelfinavir, saquinavir (potenciado con ritonavir), metadona, ribavirina, rifampicina, tacrolimus, o el anticonceptivo hormonal norgestimato/etinilestradiol.",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/83226/FT_83226.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tacrolimus",
+      "farmaco_b": "Tigeciclina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tigeciclina",
+          "extracto": "El uso concomitante de tigeciclina con los inhibidores de la calcineurina, tales como tacrolimus o ciclosporina, puede conducir a un aumento de las concentraciones mínimas en suero de los inhibidores de la calcineurina. Por lo tanto, se deben monitorizar las concentraciones séricas del inhibidor de la calcineurina durante el tratamiento con tigeciclina para evitar la toxicidad del medicamento.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/84604/FT_84604.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tacrolimus",
+      "farmaco_b": "Tofacitinib",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tofacitinib",
+          "extracto": "La administración concomitante con ketoconazol (un inhibidor potente del CYP3A4), fluconazol (un inhibidor moderado del CYP3A4 e inhibidor potente del CYP2C19), tacrolimus (un inhibidor leve del CYP3A4) y ciclosporina (un inhibidor moderado del CYP3A4) aumentó el AUC de tofacitinib, mientras que rifampicina (un inductor potente del CYP) disminuyó el AUC de tofacitinib. La administración concomitante de tofacitinib con…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1171178007/FT_1171178007.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tacrolimus",
+      "farmaco_b": "Triamtereno",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tacrolimus",
+          "extracto": "potasio (p. ej., amilorida, triamtereno o espironolactona) (ver sección 4.4). Se debe tener precaución",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/71673/FT_71673.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tacrolimus",
+      "farmaco_b": "Trimetoprima",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tacrolimus",
+          "extracto": "trimetoprima, AINE,\nganciclovir, aciclovir,\nsérico, como trimetoprima y cotrimoxazol (trimetoprima/sulfametoxazol), ya que se sabe que",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/71673/FT_71673.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tacrolimus",
+      "farmaco_b": "Valganciclovir",
+      "menciones": [
+        {
+          "segun_ficha_de": "Valganciclovir",
+          "extracto": "…r junto con medicamentos mielosupresores o que se asocian a insuficiencia renal. Estos incluyen análogos de nucleósidos (p.ej., zidovudina, didanosina, estavudina) y de nucleótidos (p.ej., tenofovir, adefovir), inmunosupresores (p.ej., ciclosporina, tacrolimus, micofenolato de mofetilo), antineoplásicos (p.ej., doxorubicina, vinblastina, vincristina, hidroxiurea) y antiinfecciosos (trimetoprim/sulfonamidas, dapsona, amfotericina B, flucitosina, pentamidina). Por lo tanto, el uso concomitante de valgancicl…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/79312/FT_79312.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tacrolimus",
+      "farmaco_b": "Vancomicina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tacrolimus",
+          "extracto": "de girasa, vancomicina,\nsulfametoxazol +",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/71673/FT_71673.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tacrolimus",
+      "farmaco_b": "Verapamilo",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tacrolimus",
+          "extracto": "diltiazem, verapamilo),\namiodarona, danazol,",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/71673/FT_71673.html"
+        },
+        {
+          "segun_ficha_de": "Verapamilo",
+          "extracto": "Tacrolimus\nPosible ? en niveles de tacrolimus\nPosible ? en niveles de tacrolimus\nAgentes reductores de lípidos(inhibidores de la HMG CoA reductasa)",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/39784/FT_39784.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tacrolimus",
+      "farmaco_b": "Vinorelbina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Vinorelbina",
+          "extracto": "Ciclosporina, tacrolimús: inmunosupresión excesiva con riesgo de linfoproliferación.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/81968/FT_81968.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tacrolimus",
+      "farmaco_b": "Voriconazol",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tacrolimus",
+          "extracto": "posaconazol, voriconazol),\nantibióticos macrólidos (p. ej.,",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/71673/FT_71673.html"
+        },
+        {
+          "segun_ficha_de": "Voriconazol",
+          "extracto": "Tacrolimus (0,1 mg/kg en\ndosis única)\nCmax tacrolimus ↑ 117%\ntacrolimus ↑ 221%",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/02212025/FT_02212025.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Talidomida",
+      "farmaco_b": "Vincristina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Talidomida",
+          "extracto": "Los medicamentos conocidos por su relación con la neuropatía periférica (por ejemplo, vincristina y bortezomib) deben usarse con precaución en los pacientes tratados con talidomida.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/85082/FT_85082.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Talidomida",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Talidomida",
+          "extracto": "Warfarina\nLa administración de dosis repetidas de talidomida 200 mg/día durante 4 días no tuvo ningún efecto sobre el cociente normalizado internacional (INR) en voluntarios sanos. Sin embargo, debido al aumento de riesgo de trombosis en pacientes con cáncer y al metabolismo de la warfarina potencialmente acelerado con los corticoesteroides, se aconseja una monitorización rigurosa de los valores del INR durante el tratamiento de combinación de talidomida-prednisona, así como durante las primeras semanas después de la finalización de dichos tratamientos.\n…osis repetidas de talidomida 200 mg/día durante 4 días no tuvo ningún efecto sobre el cociente normalizado internacional (INR) en voluntarios sanos. Sin embargo, debido al aumento de riesgo de trombosis en pacientes con cáncer y al metabolismo de la warfarina potencialmente acelerado con los corticoesteroides, se aconseja una monitorización rigurosa de los valores del INR durante el tratamiento de combinación de talidomida-prednisona, así como durante las primeras semanas después de la finalización de di…",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/85082/FT_85082.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tamoxifeno",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Warfarina",
+          "extracto": "…imetidina, omeprazol, ranitidina), cisaprida, disulfiram, estatinas (fluvastatina, lovastatina, simvastatina), fluconazol, fluorouracilo, fluoxetina, fluvoxamina, interferon alfa y beta, isoniazida, itraconazol, lornoxicam, metronidazol, saquinavir, tamoxifeno, viloxazina, virus gripales inactivos.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/63062/FT_63062.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tamsulosina",
+      "farmaco_b": "Teofilina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tamsulosina",
+          "extracto": "No se han descrito interacciones en la administración simultánea de hidrocloruro de tamsulosina con atenolol, enalapril o teofilina.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/66678/FT_66678.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tamsulosina",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tamsulosina",
+          "extracto": "In vitro, la fracción libre de tamsulosina en plasma humano, no se ve modificada por diazepam, propranolol, triclormetiazida, clormadinona, amitriptilina, diclofenaco, glibenclamida, simvastatina ni warfarina. Tampoco la tamsulosina modifica las fracciones libres de diazepam, propranolol, triclormetiazida ni clormadinona.\nSin embargo, el diclofenaco y la warfarina pueden aumentar la velocidad de eliminación de la tamsulosina.",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/66678/FT_66678.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tapentadol",
+      "farmaco_b": "Venlafaxina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Venlafaxina",
+          "extracto": "…so concomitante de otros agentes que pueden afectar al sistema de neurotransmisión serotoninérgica (incluyendo triptanes, ISRS, ISRN, litio, sibutramina, hierba de San Juan [Hypericum perforatum], fentanilo y sus análogos, tramadol, dextrometorfano, tapentadol, petidina, metadona y pentazocina), con fármacos que afectan al metabolismo de la serotonina (tales como los IMAO, por ejemplo azul de metileno), con precursores de la serotonina (tales como aportes complementarios de triptófano) o con antipsicótico…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/69149/FT_69149.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tazobactam",
+      "farmaco_b": "Vancomicina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Vancomicina",
+          "extracto": "El uso tópico o sistémico, secuencial o concurrente, de otros medicamentos potencialmente ototóxicos o nefrotóxicos, como anfotericina B, aminoglucósidos, bacitracina, polimixina B, colistina, cisplatino, viomicina, piperacilina/tazobactam, diuréticos del asa y los AINE puede aumentar la toxicidad de la vancomicina y, en caso de tener que administrarse, deben usarse con precaución y con una adecuada supervisión (véase la sección 4.4).",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/85651/FT_85651.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Telmisartan",
+      "farmaco_b": "Triamtereno",
+      "menciones": [
+        {
+          "segun_ficha_de": "Telmisartan",
+          "extracto": "Los bloqueantes de los receptores de la angiotensina II, tales como telmisartán, disminuyen la pérdida de potasio debida a los diuréticos. Los diuréticos ahorradores de potasio, como por ejemplo, espironolactona, eplerenona, triamtereno o amilorida, los suplementos de potasio o los sustitutivos de la sal que contienen potasio pueden conducir a un aumento significativo del potasio en suero. Si está indicado el uso concomitante debido a hipopotasemia documentada, deben utilizarse con…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/98090002/FT_98090002.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Telmisartan",
+      "farmaco_b": "Trimetoprima",
+      "menciones": [
+        {
+          "segun_ficha_de": "Telmisartan",
+          "extracto": "…res de potasio, inhibidores de la ECA, bloqueantes de los receptores de la angiotensina II, medicamentos antiinflamatorios no esteroideos [AINE, incluyendo inhibidores selectivos de la COX-2], heparina, inmunosupresores [ciclosporina o tacrólimus] y trimetoprima).",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/98090002/FT_98090002.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tenofovir",
+      "farmaco_b": "Tenofovir alafenamida",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tenofovir alafenamida",
+          "extracto": "No se debe administrar este medicamento de forma conjunta con medicamentos que contengan tenofovir disoproxilo, tenofovir alafenamida o adefovir dipivoxilo.\nMedicamentos que pueden afectar a tenofovir alafenamida\nTenofovir alafenamida es transportado por la P-gp y la proteína de resistencia de cáncer de mama (BCRP, por sus siglas en inglés). Se espera que los medicamentos inductores de la P-gp (por ejemplo, rifampicina, rifabutina, carbamazepina, fenobarbital o hierba de San Juan) reduzcan las concentraciones plasmáticas de tenofovir alafenamida, lo que puede ocasionar una pérdida del efecto terapéutico de Vemlidy. No se recomienda la administración concomitante de dichos medicamentos con tenofovir alafenamida.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1161154001/FT_1161154001.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tenofovir",
+      "farmaco_b": "Tenofovir disoproxil",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tenofovir disoproxil",
+          "extracto": "Tenofovir Cipla no se debe administrar concomitantemente con otros medicamentos que contengan tenofovir disoproxilo o tenofovir alafenamida.\nTenofovir Cipla no se debe administrar concomitantemente con adefovir dipivoxilo.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/83226/FT_83226.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tenofovir",
+      "farmaco_b": "Valganciclovir",
+      "menciones": [
+        {
+          "segun_ficha_de": "Valganciclovir",
+          "extracto": "…uede verse aumentada al administrar ganciclovir/valganciclovir junto con medicamentos mielosupresores o que se asocian a insuficiencia renal. Estos incluyen análogos de nucleósidos (p.ej., zidovudina, didanosina, estavudina) y de nucleótidos (p.ej., tenofovir, adefovir), inmunosupresores (p.ej., ciclosporina, tacrolimus, micofenolato de mofetilo), antineoplásicos (p.ej., doxorubicina, vinblastina, vincristina, hidroxiurea) y antiinfecciosos (trimetoprim/sulfonamidas, dapsona, amfotericina B, flucitosina,…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/79312/FT_79312.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tenofovir alafenamida",
+      "farmaco_b": "Tenofovir disoproxil",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tenofovir disoproxil",
+          "extracto": "Tenofovir Cipla no se debe administrar concomitantemente con otros medicamentos que contengan tenofovir disoproxilo o tenofovir alafenamida.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/83226/FT_83226.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tenofovir alafenamida",
+      "farmaco_b": "Velpatasvir",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tenofovir alafenamida",
+          "extracto": "Sofosbuvir/velpatasvir\n(400 mg/100 mg por vía oral,\n↔ Velpatasvir\n↑ Tenofovir alafenamida",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1161154001/FT_1161154001.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tenofovir disoproxil",
+      "farmaco_b": "Vancomicina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tenofovir disoproxil",
+          "extracto": "Se debe evitar el uso de tenofovir disoproxilo si en la actualidad o recientemente se está administrando un medicamento nefrotóxico. Algunos ejemplos incluyen, aunque no se limitan a, aminoglucósidos, amfotericina B, foscarnet, ganciclovir, pentamidina, vancomicina, cidofovir o interleucina-2 (ver sección 4.4).",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/83226/FT_83226.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tenofovir disoproxil",
+      "farmaco_b": "Velpatasvir",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tenofovir disoproxil",
+          "extracto": "Sofosbuvir/Velpatasvir (400 mg/100 mg q.d.) + Atazanavir/Ritonavir (300 mg q.d./100 mg q.d.) + Emtricitabina/Tenofovir disoproxilo (200 mg/245 mg q.d.)\nVelpatasvir:\nAUC: ↑ 142%",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/83226/FT_83226.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Teofilina",
+      "farmaco_b": "Terbinafina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Terbinafina",
+          "extracto": "No se observó efecto de la terbinafina sobre la farmacocinética del fluconazol. Además no hubo interacción clínicamente relevante entre terbinafina y los medicamentos concomitantes potenciales, cotrimoxazol (trimetoprim y sulfametoxazol), zidovudina o teofilina.",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/68185/FT_68185.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Teofilina",
+      "farmaco_b": "Teriflunomida",
+      "menciones": [
+        {
+          "segun_ficha_de": "Teriflunomida",
+          "extracto": "Las dosis repetidas de teriflunomida redujeron la Cmáx y el AUC medios de la cafeína (sustrato CYP1A2) en un 18% y un 55%, respectivamente, lo que sugiere que teriflunomida puede ser un inductor débil del CYP1A2 in vivo. Así, los medicamentos metabolizados por el CYP1A2 (como duloxetina, alosetron, teofilina y tizanidina) se deben utilizar con precaución durante el tratamiento con teriflunomida, ya que podría reducir la eficacia de estos medicamentos.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/88843/FT_88843.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Teofilina",
+      "farmaco_b": "Tiamazol",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tiamazol",
+          "extracto": "El tiamazol puede potenciar los efectos de los siguientes fármacos: el propranolol u otros beta-bloqueantes (provocando broncoconstricción en hipertiroideos asmáticos o bronquíticos), los glucósidos digitálicos y la teofilina, siendo necesario un reajuste (disminución) de la dosis de estos fármacos.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/84928/FT_84928.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Teofilina",
+      "farmaco_b": "Tocilizumab",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tocilizumab",
+          "extracto": "…an individualmente y se metabolizan mediante CYP450, 3A4, 1A2, 2C9 (p. ej., metilprednisolona, dexametasona, (con la posibilidad de padecer el síndrome de abstinencia de los glucocorticoides orales), atorvastatina, antagonistas del canal del calcio, teofilina, warfarina, fenprocumona, fenitoína, ciclosporina o benzodiazepinas), porque puede ser necesario un aumento de dosis para mantener el efecto terapéutico. Dada la larga semivida de eliminación (t1/2), el efecto de tocilizumab sobre la actividad del e…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1241896007/FT_1241896007.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Teofilina",
+      "farmaco_b": "Verapamilo",
+      "menciones": [
+        {
+          "segun_ficha_de": "Verapamilo",
+          "extracto": "Teofilina\n? aclaramiento oral y sistémico en ? 20%",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/39784/FT_39784.html"
+        },
+        {
+          "segun_ficha_de": "Teofilina",
+          "extracto": "- antagonistas del calcio (ej.: verapamilo y diltiazem),\n- propranolol,",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/45303/FT_45303.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Terbinafina",
+      "farmaco_b": "Tetrabenazina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tetrabenazina",
+          "extracto": "Los ensayos in vitro e in vivo indican que los metabolitos de la tetrabenazina, α-DTBZ y β-DTBZ son sustratos del CYP2D6. Se debe tener precaución cuando se administre un inhibidor de CYP2D6 (como fluoxetina, paroxetina, quinidina, duloxetina, terbinafina, amiodarona o sertralina) a un paciente que ya está recibiendo una dosis estable de tetrabenazina y se debe considerar la reducción de la dosis de tetrabenazina. No se ha evaluado el efecto de inhibidores de CYP2D6 moderados o débiles, como duloxeti…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/70142/FT_70142.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Terbinafina",
+      "farmaco_b": "Zidovudina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Terbinafina",
+          "extracto": "No se observó efecto de la terbinafina sobre la farmacocinética del fluconazol. Además no hubo interacción clínicamente relevante entre terbinafina y los medicamentos concomitantes potenciales, cotrimoxazol (trimetoprim y sulfametoxazol), zidovudina o teofilina.",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/68185/FT_68185.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Teriflunomida",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Teriflunomida",
+          "extracto": "Efecto de teriflunomida en la warfarina\nLas dosis repetidas de teriflunomida no tuvieron efecto en la farmacocinética de S-warfarina, lo que indica que teriflunomida no es inhibidora ni inductora del CYP2C9. No obstante, se observó una reducción del 25% en el Cociente Normalizado Internacional (INR) cuando se administró teriflunomida conjuntamente con warfarina, en comparación con warfarina sola. Así, cuando se administre warfarina conjuntamente con teriflunomida, deberán realizarse un seguimiento y una monitorización estrecha del INR.\nLas dosis repetidas de teriflunomida no tuvieron efecto en la farmacocinética de S-warfarina, lo que indica que teriflunomida no es inhibidora ni inductora del CYP2C9. No obstante, se observó una reducción del 25% en el Cociente Normalizado Internacional (INR) cuando se administró teriflunomida conjuntamente con warfarina, en comparación co…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/88843/FT_88843.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Teriflunomida",
+      "farmaco_b": "Zidovudina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Teriflunomida",
+          "extracto": "Hubo un incremento de la Cmáx y AUC medios del cefaclor (1,43 y 1,54 veces, respectivamente) tras la administración de dosis repetidas de teriflunomida, lo que sugiere que teriflunomida inhibe el OAT3 in vivo. Por tanto, se recomienda tener precaución a la hora de administrar teriflunomida conjuntamente con sustratos de OAT3, como cefaclor, penicilina G, ciprofloxacino, indometacina, ketoprofeno, furosemida, cimetidina, metotrexato o zidovudina.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/88843/FT_88843.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Testosterona",
+      "farmaco_b": "Testosterona undecanoato",
+      "menciones": [
+        {
+          "segun_ficha_de": "Testosterona undecanoato",
+          "extracto": "Se ha informado que la testosterona y sus derivados aumentan la actividad de los anticoagulantes orales derivados cumarínicos. Aquellos pacientes en tratamiento con anticoagulantes orales requieren un estrecho seguimiento, especialmente durante el comienzo y finalización de la terapia con andrógenos. Se recomienda un aumento de la monitorización del tiempo de la protrombina y de las determinaciones de INR.\nEl uso concomitante de tratamiento sustitutivo con testosterona e inhibidores del cotransportador de sodio-glucosa de tipo 2 (SGLT-2) se ha asociado a un aumento del riesgo de eritrocitosis. Dado que ambas sustancias pueden elevar de forma independiente los niveles del hematocrito, es posible un efecto acumulativo (ver también sección 4.4). Se recomienda vigilar los niveles de hematocrito y hemoglobina en pacientes que reciban ambos tratamientos.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/66470/FT_66470.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tibolona",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tibolona",
+          "extracto": "Tibolona puede potenciar el efecto de warfarina, por lo que deben tomarse precauciones si se asocia tibolona con anticoagulantes, especialmente al iniciar o suspender el tratamiento simultáneo con tibolona. Se desconoce el efecto de tibolona sobre la acción de otros anticoagulantes.\nSi es necesario, hay que ajustar la dosis de warfarina.\nLa información sobre las interacciones farmacocinéticas con tibolona es limitada.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/60100/FT_60100.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Ticagrelor",
+      "farmaco_b": "Verapamilo",
+      "menciones": [
+        {
+          "segun_ficha_de": "Ticagrelor",
+          "extracto": "No hay datos disponibles sobre el uso concomitante de ticagrelor con otros principios activos que también son inhibidores potentes de la P‑gp e inhibidores moderados del CYP3A4 (por ejemplo, verapamilo, quinidina) que también pueden aumentar la exposición de ticagrelor. Si la asociación no puede evitarse, su uso concomitante debe realizarse con precaución.\n…ciones adversas clínicamente significativas en el estudio PLATO tras la administración concomitante de uno o más medicamentos conocidos por inducir bradicardia (por ejemplo, 96% betabloqueantes, 33% antagonistas de los canales de calcio, diltiazem y verapamilo y 4% digoxina).",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/110655009/FT_110655009.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Ticagrelor",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Ticagrelor",
+          "extracto": "La administración concomitante de ticagrelor y tolbutamida no alteró las concentraciones plasmáticas de ninguno de los dos medicamentos, lo que indica que el ticagrelor no es un inhibidor del CYP2C9 y, por tanto, es improbable que altere el metabolismo mediado por CYP2C9 de medicamentos como la warfarina y la tolbutamida.",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/110655009/FT_110655009.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tigeciclina",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tigeciclina",
+          "extracto": "La administración concomitante de tigeciclina y warfarina (25 mg como dosis única) en individuos sanos dio lugar a una disminución del aclaramiento del 40% y del 23% de R-warfarina y de S-warfarina, y a un aumento del AUC del 68% y del 29%, respectivamente. El mecanismo de esta interacción no ha sido todav…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/84604/FT_84604.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Timolol",
+      "farmaco_b": "Verapamilo",
+      "menciones": [
+        {
+          "segun_ficha_de": "Timolol",
+          "extracto": "- Antagonistas del calcio: verapamilo y en menor medida diltiazem: efecto negativo sobre la contractilidad y la conducción Aurículo-Ventricular.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/55808/FT_55808.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tiopental",
+      "farmaco_b": "Vancomicina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tiopental",
+          "extracto": "Antibacterianos: Los anestésicos generales posiblemente potencian la hepatotoxicidad de la isoniazida; los efectos del tiopental se ven potenciados por las sulfonamidas; pueden producirse reacciones de hipersensibilidad cuando se administran anestésicos generales con vancomicina intravenosa.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/49591/FT_49591.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tirofiban",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tirofiban",
+          "extracto": "El uso de varios inhibidores de la agregación plaquetaria aumenta el riesgo de hemorragia, lo mismo que su combinación con heparina, warfarina y trombolíticos. Los parámetros clínicos y biológicos de la hemostasia deben vigilarse regularmente.\nEl uso concomitante de warfarina con AGRASTAT más heparina se asoció a un aumento del riesgo de hemorragia.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/62713/FT_62713.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tobramicina",
+      "farmaco_b": "Vancomicina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tobramicina",
+          "extracto": "…colistina (puede aumentar el resigo de nefrotoxicidad y/o bloqueo neuromuscular que puede dar lugar a depresión o parálisis respiratoria (apnea)), cisplatino (riesgo aumentado de nefrotoxicidad y ototoxicidad), clindamicina, agentes inmunopresores y vancomicina, requiere una atenta supervisión.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/65261/FT_65261.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tobramicina",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tobramicina",
+          "extracto": "Warfarina y fenindiona\nSe sabe que la tobramicina potencia la warfarina y fenindiona.\nSe sabe que la tobramicina potencia la warfarina y fenindiona.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/65261/FT_65261.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tocilizumab",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tocilizumab",
+          "extracto": "…almente y se metabolizan mediante CYP450, 3A4, 1A2, 2C9 (p. ej., metilprednisolona, dexametasona, (con la posibilidad de padecer el síndrome de abstinencia de los glucocorticoides orales), atorvastatina, antagonistas del canal del calcio, teofilina, warfarina, fenprocumona, fenitoína, ciclosporina o benzodiazepinas), porque puede ser necesario un aumento de dosis para mantener el efecto terapéutico. Dada la larga semivida de eliminación (t1/2), el efecto de tocilizumab sobre la actividad del enzima CYP45…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1241896007/FT_1241896007.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tolterodina",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tolterodina",
+          "extracto": "Los estudios de interacción farmacológica no han mostrado interacciones con la warfarina ni con anticonceptivos orales combinados (etinilestradiol/levonorgestrel).",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/77250/FT_77250.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Topiramato",
+      "farmaco_b": "Venlafaxina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Topiramato",
+          "extracto": "Venlafaxina\n↔",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/69661/FT_69661.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Topiramato",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Topiramato",
+          "extracto": "Warfarina\nSe ha notificado una disminución del tiempo de protrombina/índice internacional normalizado (TP/INR) en pacientes tratados con topiramato en combinación con warfarina. Por tanto, se debe vigilar estrechamente el INR en los pacientes tratados concomitantemente con topiramato y warfarina.\nSe ha notificado una disminución del tiempo de protrombina/índice internacional normalizado (TP/INR) en pacientes tratados con topiramato en combinación con warfarina. Por tanto, se debe vigilar estrechamente el INR en los pacientes tratados concomitantemente con topiramato y warfarina.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/69661/FT_69661.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Toxina botulinica",
+      "farmaco_b": "Vecuronio",
+      "menciones": [
+        {
+          "segun_ficha_de": "Toxina botulinica",
+          "extracto": "Por lo tanto, el empleo concomitante de BOCOUTURE con aminoglucósidos o espectinomicina requiere especial precaución. Los relajantes musculares periféricos deben usarse con precaución, reduciendo, si fuese necesario, la dosis inicial del relajante o empleando mejor una sustancia de acción intermedia como vecuronio o atracurio que relajantes con efectos más prolongados.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/81177/FT_81177.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tramadol",
+      "farmaco_b": "Venlafaxina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Venlafaxina",
+          "extracto": "…a, particularmente con el uso concomitante de otros agentes que pueden afectar al sistema de neurotransmisión serotoninérgica (incluyendo triptanes, ISRS, ISRN, litio, sibutramina, hierba de San Juan [Hypericum perforatum], fentanilo y sus análogos, tramadol, dextrometorfano, tapentadol, petidina, metadona y pentazocina), con fármacos que afectan al metabolismo de la serotonina (tales como los IMAO, por ejemplo azul de metileno), con precursores de la serotonina (tales como aportes complementarios de tr…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/69149/FT_69149.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Tramadol",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Tramadol",
+          "extracto": "Debe tenerse precaución durante el tratamiento concomitante de tramadol y derivados cumarínicos (por ejemplo warfarina) ya que se han notificado casos en algunos pacientes de aumento del INR (cociente internacional normalizado) con hemorragia importante y equimosis.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/61784/FT_61784.html"
+        },
+        {
+          "segun_ficha_de": "Warfarina",
+          "extracto": "- Inhibidores enzimáticos: pueden potenciar el efecto anticoagulante, con riesgo de hemorragias, debido a una inhibición de su metabolismo hepático, cuando se administra conjuntamente con: alopurinol, analgésicos (dextropropoxifeno, tramadol), antiarrítmicos (amiodarona), antibacterianos (ciprofloxacina, claritromicina, eritromicina, norfloxacino, ofloxacino, perfloxacina, cloranfenicol), antiulcerosos (cimetidina, omeprazol, ranitidina), cisaprida, disulfiram, estatinas (fluvastatina, …",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/63062/FT_63062.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Trastuzumab",
+      "farmaco_b": "Trastuzumab deruxtecan",
+      "menciones": [
+        {
+          "segun_ficha_de": "Trastuzumab",
+          "extracto": "La administración junto con ritonavir, un inhibidor de OATP1B, CYP3A y gp-P, o con itraconazol, un inhibidor potente de CYP3A y gp-P, no produjo un aumento clínicamente significativo (10-20 % aproximadamente) de la exposición a trastuzumab deruxtecán ni al inhibidor de la topoisomerasa I liberado, DXd. No es necesario ajustar la dosis durante la administración de trastuzumab deruxtecán junto con medicamentos que son inhibidores de CYP3A o de los transportadores OATP1B o gp-P (ver sección 5.2).",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1201508001/FT_1201508001.html"
+        },
+        {
+          "segun_ficha_de": "Trastuzumab deruxtecan",
+          "extracto": "La administración junto con ritonavir, un inhibidor de OATP1B, CYP3A y gp-P, o con itraconazol, un inhibidor potente de CYP3A y gp-P, no produjo un aumento clínicamente significativo (10-20 % aproximadamente) de la exposición a trastuzumab deruxtecán ni al inhibidor de la topoisomerasa I liberado, DXd. No es necesario ajustar la dosis durante la administración de trastuzumab deruxtecán junto con medicamentos que son inhibidores de CYP3A o de los transportadores OATP1B o gp-P (ver sección 5.2).",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1201508001/FT_1201508001.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Trastuzumab",
+      "farmaco_b": "Trastuzumab emtansina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Trastuzumab emtansina",
+          "extracto": "Los estudios de metabolismo in vitro en microsomas hepáticos humanos sugieren que DM1, un componente de trastuzumab emtansina, es metabolizado principalmente por CYP3A4 y en menor medida, por CYP3A5. Se debe evitar el uso concomitante de inhibidores potentes de CYP3A4 (p. ej., ketoconazol, itraconazol, claritromicina, atazanavir, indinavir, nefazodona, nelfinavir…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/113885001/FT_113885001.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Trastuzumab emtansina",
+      "farmaco_b": "Voriconazol",
+      "menciones": [
+        {
+          "segun_ficha_de": "Trastuzumab emtansina",
+          "extracto": "…e por CYP3A4 y en menor medida, por CYP3A5. Se debe evitar el uso concomitante de inhibidores potentes de CYP3A4 (p. ej., ketoconazol, itraconazol, claritromicina, atazanavir, indinavir, nefazodona, nelfinavir, ritonavir, saquinavir, telitromicina y voriconazol) durante el tratamiento con trastuzumab emtansina, debido a que existe el potencial de que se incremente la exposición y la toxicidad de DM1. Se considerará el uso concomitante de un medicamento alternativo cuyo potencial de inhibición de CYP3A4 sea…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/113885001/FT_113885001.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Trazodona",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Trazodona",
+          "extracto": "Warfarina:\nSe han notificado casos de cambios en el tiempo de protrombina en pacientes que reciben concomitantemente trazodona y warfarina.\nSe han notificado casos de cambios en el tiempo de protrombina en pacientes que reciben concomitantemente trazodona y warfarina.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/83568/FT_83568.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Treprostinilo",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Treprostinilo",
+          "extracto": "…oncomitante de antiagregantes plaquetarios complementarios en pacientes que reciban anticoagulantes. La perfusión subcutánea continua de treprostinilo no ha afectado a las propiedades farmacodinámicas o farmacocinéticas de una dosis única (25 mg) de warfarina. No se dispone de datos sobre el riesgo de hemorragia en caso de administración concomitante de treprostinilo y medicamentos conocidos como «donantes de óxido nítrico».",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/84984/FT_84984.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Upadacitinib",
+      "farmaco_b": "Voriconazol",
+      "menciones": [
+        {
+          "segun_ficha_de": "Upadacitinib",
+          "extracto": "La exposición a upadacitinib aumenta cuando se administra de forma concomitante con inhibidores potentes del CYP3A4 (como ketoconazol, itraconazol, posaconazol, voriconazol, claritromicina y pomelo). En un estudio clínico, la administración concomitante de upadacitinib con ketoconazol aumentó en un 70% y un 75% la Cmáx y el AUC de upadacitinib, respectivamente. Upadacitinib 15 mg una vez al día se debe utilizar con pre…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1191404001/FT_1191404001.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Valganciclovir",
+      "farmaco_b": "Vinblastina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Valganciclovir",
+          "extracto": "…al. Estos incluyen análogos de nucleósidos (p.ej., zidovudina, didanosina, estavudina) y de nucleótidos (p.ej., tenofovir, adefovir), inmunosupresores (p.ej., ciclosporina, tacrolimus, micofenolato de mofetilo), antineoplásicos (p.ej., doxorubicina, vinblastina, vincristina, hidroxiurea) y antiinfecciosos (trimetoprim/sulfonamidas, dapsona, amfotericina B, flucitosina, pentamidina). Por lo tanto, el uso concomitante de valganciclovir con estos medicamentos sólo se debe considerar si los posibles beneficios…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/79312/FT_79312.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Valganciclovir",
+      "farmaco_b": "Vincristina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Valganciclovir",
+          "extracto": "…luyen análogos de nucleósidos (p.ej., zidovudina, didanosina, estavudina) y de nucleótidos (p.ej., tenofovir, adefovir), inmunosupresores (p.ej., ciclosporina, tacrolimus, micofenolato de mofetilo), antineoplásicos (p.ej., doxorubicina, vinblastina, vincristina, hidroxiurea) y antiinfecciosos (trimetoprim/sulfonamidas, dapsona, amfotericina B, flucitosina, pentamidina). Por lo tanto, el uso concomitante de valganciclovir con estos medicamentos sólo se debe considerar si los posibles beneficios superan a lo…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/79312/FT_79312.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Valganciclovir",
+      "farmaco_b": "Zidovudina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Valganciclovir",
+          "extracto": "Zidovudina\nTanto zidovudina como ganciclovir pueden producir neutropenia y anemia. Puede darse una interacción farmacodinámica por la administración concomitante de ambos medicamentos. Algunos pacientes pueden no tolerar el tratamiento conjunto a dosis completas (ver sección 4.4).\nTanto zidovudina como ganciclovir pueden producir neutropenia y anemia. Puede darse una interacción farmacodinámica por la administración concomitante de ambos medicamentos. Algunos pacientes pueden no tolerar el tratamiento conjunto a dosis completas (ver sección 4.4).",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/79312/FT_79312.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Valsartan",
+      "farmaco_b": "Vildagliptina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Vildagliptina",
+          "extracto": "Combinación con amlodipino, ramipril, valsartán o simvastatina\nSe han realizado ensayos clínicos de interacciones farmacológicas con amlodipino, ramipril, valsartán y simvastatina en sujetos sanos. En estos ensayos no se han observado interacciones farmacocinéticas relevantes tras la administración concomitante de vildagliptina.",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/07414005/FT_07414005.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Valsartan",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Valsartan",
+          "extracto": "En estudios de interacción farmacológica con valsartán, no se han hallado interacciones clínicamente significativas entre valsartán y cualquiera de las siguientes sustancias: cimetidina, warfarina, furosemida, digoxina, atenolol, indometacina, hidroclorotiazida, amlodipino y glibenclamida.",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/64473/FT_64473.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Venetoclax",
+      "farmaco_b": "Verapamilo",
+      "menciones": [
+        {
+          "segun_ficha_de": "Venetoclax",
+          "extracto": "…concomitante de venetoclax con inhibidores potentes de la CYP3A (p. ej., itraconazol, ketoconazol, posaconazol, voriconazol, claritromicina, ritonavir) o inhibidores moderados de la CYP3A (p. ej., ciprofloxacino, diltiazem, eritromicina, fluconazol, verapamilo), la dosis de venetoclax se debe administrar según la Tabla 7. Se debe supervisar más estrechamente a los pacientes para detectar signos de reacciones adversas y se puede necesitar un nuevo ajuste de la dosis. La dosis de venetoclax utilizada antes …",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/161138005/FT_161138005.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Venetoclax",
+      "farmaco_b": "Voriconazol",
+      "menciones": [
+        {
+          "segun_ficha_de": "Voriconazol",
+          "extracto": "Venetoclax\n[sustrato del CYP3A]\nvenetoclax.\nLa administración concomitante",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/02212025/FT_02212025.html"
+        },
+        {
+          "segun_ficha_de": "Venetoclax",
+          "extracto": "En los pacientes que requieran el uso concomitante de venetoclax con inhibidores potentes de la CYP3A (p. ej., itraconazol, ketoconazol, posaconazol, voriconazol, claritromicina, ritonavir) o inhibidores moderados de la CYP3A (p. ej., ciprofloxacino, diltiazem, eritromicina, fluconazol, verapamilo), la dosis de venetoclax se debe administrar según la Tabla 7. Se debe supervisar más estrechamente a los pacien…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/161138005/FT_161138005.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Venetoclax",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Venetoclax",
+          "extracto": "Warfarina\nEn un estudio de interacciones farmacológicas en tres sujetos sanos, la administración de una sola dosis de 400 mg de venetoclax con 5 mg de warfarina resultó en un incremento del 18% al 28% en la Cmáx y el AUC de R-warfarina y S-warfarina. Puesto que venetoclax no se administró hasta alcanzar el estado estacionario, se recomienda supervisar estrechamente el índice internacional normalizado (INR) en pacientes que reciben warfarina.\nEn un estudio de interacciones farmacológicas en tres sujetos sanos, la administración de una sola dosis de 400 mg de venetoclax con 5 mg de warfarina resultó en un incremento del 18% al 28% en la Cmáx y el AUC de R-warfarina y S-warfarina. Puesto que venetoclax no se administró hasta alcanzar el estado estacionario, se recomienda supervisar estrechamente el índice internacional normalizado (INR) en pacientes que reciben warfarina.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/161138005/FT_161138005.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Venlafaxina",
+      "farmaco_b": "Voriconazol",
+      "menciones": [
+        {
+          "segun_ficha_de": "Venlafaxina",
+          "extracto": "…amente) y O-desmetilvenlafaxina (del 33% y del 23% en pacientes ML y MR de CYP2D6, respectivamente) tras la administración de ketoconazol. El uso concomitante de inhibidores de CYP3A4 (por ejemplo, atazanavir, claritromicina, indinavir, itraconazol, voriconazol, posaconazol, ketoconazol, nelfinavir, ritonavir, saquinavir, telitromicina) y venlafaxina puede aumentar los niveles de venlafaxina y O-desmetilvenlafaxina. Por tanto, se recomienda precaución si el tratamiento de un paciente incluye un inhibidor d…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/69149/FT_69149.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Venlafaxina",
+      "farmaco_b": "Zolpidem",
+      "menciones": [
+        {
+          "segun_ficha_de": "Zolpidem",
+          "extracto": "…ión de la capacidad para conducir (ver secciones 4.4 y 4.7). Asimismo, se han notificado casos aislados de alucinaciones visuales en pacientes tratados con zolpidem junto con antidepresivos, incluidos bupropión, desipramina, fluoxetina, sertralina y venlafaxina.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/65400/FT_65400.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Verapamilo",
+      "farmaco_b": "Vinorelbina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Vinorelbina",
+          "extracto": "…s específicos sobre el tema, se requiere precaución al combinar la administración de Vinorelbina Accord con moduladores potentes de este transportador de membrana. El uso concomitante con inhibidores (p. ej., ritonavir, claritromicina, ciclosporina, verapamilo, quinidina) o inductores (p. ej., véase la lista de inductores de la CYP3A4) de esta proteína transportadora puede afectar a la concentración de vinorelbina.",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/81968/FT_81968.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Vildagliptina",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Vildagliptina",
+          "extracto": "Digoxina (sustrato de la glicoproteína P, gpP), warfarina (sustrato del CYP2C9)",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/07414005/FT_07414005.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Vinblastina",
+      "farmaco_b": "Voriconazol",
+      "menciones": [
+        {
+          "segun_ficha_de": "Voriconazol",
+          "extracto": "vinblastina)\n[sustratos del CYP3A4]",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/02212025/FT_02212025.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Vinblastina",
+      "farmaco_b": "Zidovudina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Zidovudina",
+          "extracto": "…amiento simultáneo, especialmente la terapia aguda, con fármacos potencialmente nefrotóxicos o mielosupresores (por ejemplo, pentamidina sistémica, dapsona, pirimetamina, cotrimoxazol, anfotericina, flucitosina, ganciclovir, interferón, vincristina, vinblastina y doxorrubicina) puede aumentar el riesgo de reacciones adversas a zidovudina. Si es necesario el tratamiento conjunto con cualquiera de estos fármacos, se deberá tener precaución especial y se controlará la función renal y los parámetros hematológi…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/69184/FT_69184.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Vincristina",
+      "farmaco_b": "Voriconazol",
+      "menciones": [
+        {
+          "segun_ficha_de": "Vincristina",
+          "extracto": "Aunque no hay estudios in vivo ni in vitro, el voriconazol puede aumentar las concentraciones plasmáticas de los alcaloides de la vinca, incluido el sulfato de vincristina, pudiendo llegar a provocar neurotoxicidad. Por lo tanto, se recomienda considerar un ajuste de dosis de sulfato de vincristina (ver sección 4.2).\nKetoconazol: La administración concomitante de antifúngicos azólicos (p. ej., itraconazol, voriconazol, posaconazol, isavuconazol y fluconazol) con vincristina puede aumentar las concentraciones plasmáticas de vincristina, lo que puede dar lugar a una aparición temprana o a un aumento de la gravedad de la neurotoxicidad y otras reacciones adversas (v…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/62378/FT_62378.html"
+        },
+        {
+          "segun_ficha_de": "Voriconazol",
+          "extracto": "incluyen, entre otros:vincristina y\nvinblastina)",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/02212025/FT_02212025.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Vincristina",
+      "farmaco_b": "Zidovudina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Zidovudina",
+          "extracto": "El tratamiento simultáneo, especialmente la terapia aguda, con fármacos potencialmente nefrotóxicos o mielosupresores (por ejemplo, pentamidina sistémica, dapsona, pirimetamina, cotrimoxazol, anfotericina, flucitosina, ganciclovir, interferón, vincristina, vinblastina y doxorrubicina) puede aumentar el riesgo de reacciones adversas a zidovudina. Si es necesario el tratamiento conjunto con cualquiera de estos fármacos, se deberá tener precaución especial y se controlará la función renal y los parámetr…",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/69184/FT_69184.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Voriconazol",
+      "farmaco_b": "Warfarina",
+      "menciones": [
+        {
+          "segun_ficha_de": "Voriconazol",
+          "extracto": "Warfarina (dosis única de 30 mg,\nadministrada",
+          "posible_sin_interaccion": false,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/02212025/FT_02212025.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Warfarina",
+      "farmaco_b": "Ziprasidona",
+      "menciones": [
+        {
+          "segun_ficha_de": "Ziprasidona",
+          "extracto": "Ziprasidona se une ampliamente a proteínas plasmáticas. In vitro, la unión de ziprasidona a proteínas plasmáticas no se vio alterada por warfarina o propranolol, dos medicamentos con elevada afinidad por proteínas, ni tampoco ziprasidona alteró la unión de estos fármacos a proteínas en plasma humano. Por este motivo, el potencial de interacción de medicamentos con ziprasidona por desplazamiento, es improbable.",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/80958/FT_80958.html"
+        }
+      ]
+    },
+    {
+      "farmaco_a": "Warfarina",
+      "farmaco_b": "Zolpidem",
+      "menciones": [
+        {
+          "segun_ficha_de": "Zolpidem",
+          "extracto": "No se observaron interacciones farmacocinéticas significativas al administrar zolpidem con ranitidina, warfarina o digoxina.",
+          "posible_sin_interaccion": true,
+          "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/65400/FT_65400.html"
+        }
+      ]
+    }
+  ]
+}

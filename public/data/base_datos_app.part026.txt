@@ -1,0 +1,872 @@
+ reciban anticoagulantes orales, concretamente en los primeros días de tratamiento con parecoxib o cuando se cambie la dosis del mismo (ver sección 4.4).\nDynastat no tuvo efectos sobre la inhibición de la agregación plaquetaria o los tiempos de hemorragia mediados por el ácido acetilsalicílico. Los ensayos clínicos indican que Dynastat puede administrarse con dosis bajas de ácido acetilsalicílico (≤325 mg). En los estudios presentados, al igual que con otros AINE, cuando se administra parecoxib concomitantemente con bajas dosis de ácido acetilsalicílico, se ha observado un riesgo incrementado de ulceración gastrointestinal o de otras complicaciones gastrointestinales en comparación con la utilización de parecoxib solo (ver sección 5.1).\nLa administración conjunta de parecoxib y heparina no afectó la farmacodinamia de la heparina (tiempo parcial de tromboplastina activada) cuando se comparó con la de la heparina sola.\nLa inhibición de las prostaglandinas provocada por los AINEs, incluidos los inhibidores de la COX-2, puede reducir el efecto de los inhibidores de la enzima convertidora de angiotensina (ECA), los antagonistas de la angiotensina II, los bloqueantes β adrenérgicos y los diuréticos. Se debe tener en cuenta esta interacción en el caso de los pacientes que estén recibiendo parecoxib de forma concomitante con inhibidores de la ECA, antagonistas de la angiotensina II, bloqueantes β adrenérgicos y diuréticos.\nEn pacientes de edad avanzada, con depleción de volumen (incluidos aquellos en terapia diurética) o con función renal comprometida, la administración conjunta de AINEs, incluyendo los inhibidores selectivos de la COX-2, con los inhibidores de la enzima convertidora de angiotensina (ECA) o antagonistas de la angiotensina II, puede causar un mayor deterioro de la función renal, incluyendo una posible insuficiencia renal aguda. Estos efectos son normalmente reversibles.\nPor este motivo, la administración concomitante de estos medicamentos se debe realizar con precaución. Los pacientes deben estar suficientemente hidratados y se debe valorar la necesidad de monitorizar la función renal al comienzo del tratamiento concomitante y, posteriormente, de forma periódica.\nSe ha sugerido que la administración simultánea de AINEs y ciclosporina o tacrolimus incrementa el efecto nefrotóxico de la ciclosporina y el tacrolimus debido a los efectos de los AINEs en las prostaglandinas renales. Cuando se administren simultáneamente parecoxib y cualquiera de estos medicamentos, debería monitorizarse la función renal.\nDynastat puede ser administrado simultáneamente con analgésicos opioides. En los ensayos clínicos, las necesidades diarias de opioides se redujeron significativamente cuando se administraron conjuntamente con parecoxib.\nEfecto de otros medicamentos sobre la farmacocinética de parecoxib (o su metabolito activo valdecoxib)\nEl parecoxib se hidroliza rápidamente al metabolito activo valdecoxib. Los estudios en humanos demostraron que el metabolismo de valdecoxib se realiza predominantemente por la vía de las isoenzimas CYP 3A4 y 2C9.\nLa exposición plasmática (AUC y Cmax) a valdecoxib se incrementó (62% y 19%, respectivamente) cuando se administró concomitantemente con fluconazol (un inhibidor predominantemente de CYP2C9), lo que indica que la dosis de parecoxib debe reducirse en los pacientes que estén recibiendo tratamiento con fluconazol.\nLa exposición plasmática (AUC y Cmax) a valdecoxib se incrementó (38% y 24%, respectivamente) cuando se administró concomitantemente con ketoconazol (inhibidor de CYP3A4), sin embargo, generalmente no es necesario un ajuste de la dosis en los pacientes que reciben ketoconazol.\nEl efecto de la inducción enzimática no ha sido estudiado. El metabolismo de valdecoxib puede aumentar cuando se administra junto con inductores enzimáticos tales como rifampicina, fenitoína, carbamazepina o dexametasona.\nEfecto de parecoxib (o su metabolito activo valdecoxib) sobre la farmacocinética de otros medicamentos\nEl tratamiento con valdecoxib (40 mg dos veces al día durante 7 días) provocó un aumento tres veces superior en la concentración plasmática de dextrometorfano (sustrato de CYP2D6). Por tanto, se debe tener precaución cuando se administre Dynastat concomitantemente con medicamentos metabolizados predominantemente por CYP2D6 y con márgenes terapéuticos estrechos (por ejemplo, flecainida, propafenona, metoprolol).\nLa exposición plasmática de omeprazol (sustrato de CYP2C19), 40 mg una vez al día, se incrementó en un 46% después de la administración de 40 mg de valdecoxib dos veces al día durante 7 días, mientras que la exposición plasmática a valdecoxib no resultó afectada. Estos resultados indican que aunque valdecoxib no es metabolizado por CYP2C19, puede ser un inhibidor de esta isoenzima. Por tanto, se debe tener precaución cuando se administre Dynastat con medicamentos que sean sustratos de CYP2C19 (ej.: fenitoína, diazepam o imipramina).\nEn dos estudios de interacción farmacocinética en pacientes con artritis reumatoide que recibían semanalmente una dosis estable de metotrexato (5-20 mg/semana, en forma de dosis única administrada por vía oral o IM), valdecoxib administrado por vía oral (10 mg dos veces al día o 40 mg dos veces al día) tuvo un efecto escaso o nulo sobre las concentraciones plasmáticas de metotrexato en equilibrio. Sin embargo, se recomienda proceder con precaución cuando se administre metotrexato simultáneamente con AINEs, puesto que la administración de AINEs puede aumentar las concentraciones plasmáticas de metotrexato. Debe considerarse una monitorización adecuada de la toxicidad relacionada con metotrexato cuando se administren conjuntamente parecoxib y metotrexato.\nLa administración concomitante de valdecoxib y litio produjo disminuciones significativas en el aclaramiento sérico (25%) y en el aclaramiento renal (30%) del litio con una exposición sérica un 34% más alta en comparación con la del litio sólo. La concentración sérica del litio debe controlarse cuidadosamente cuando se inicie o se cambie el tratamiento con parecoxib en los pacientes que reciben litio.\nLa administración concomitante de valdecoxib con glibenclamida (sustrato del CYP3A4) no afectó ni a la farmacocinética (exposición) ni a la farmacodinamia (niveles de insulina y de glucosa en sangre) de la glibenclamida.\nAnestésicos inyectables\nLa administración conjunta de 40 mg de parecoxib por vía IV con propofol (sustrato de CYP2C9) o midazolam (sustrato de CYP3A4) no afectó ni la farmacocinética (metabolismo y exposición) ni la farmacodinamia (efectos sobre el EEG, tests psicomotores y recuperación de la sedación) del propofol o del midazolam administrados por vía IV. Adicionalmente, la administración conjunta de valdecoxib no tuvo un efecto clínicamente significativo sobre el metabolismo hepático o intestinal mediado por CYP3A4 de midazolam administrado por vía oral. La administración de 40 mg de parecoxib por vía IV, no tuvo efectos significativos sobre la farmacocinética del fentanilo o del alfentanilo (sustratos CYP3A4) administrados por vía IV.\nAnestésicos por inhalación\nNo se han realizado estudios formales de interacción. En estudios de cirugía en los que se administró parecoxib en el pre-operatorio, no se evidenció interacción farmacodinámica en los pacientes que recibieron parecoxib y los agentes anestésicos por inhalación, óxido nitroso e isoflurano (ver sección 5.1).",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "betametasona_fosfato_acetato_3mg_solucion_inyectable",
+    "principio_activo": "Betametasona fosfato / Acetato",
+    "presentacion_chile": "BETAMETASONA FOSF/ACET 3/3MG S.INY 3A5ML",
+    "forma_farmaceutica": "Solución Inyectable",
+    "masa_valor": 3,
+    "masa_unidad": "mg",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Parenteral",
+      "url_ficha_tecnica": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-20097%2F23",
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": "ISP (Chile)"
+    }
+  },
+  {
+    "id": "dinutuximab_beta_20mg_4_5ml",
+    "principio_activo": "Dinutuximab beta",
+    "presentacion_chile": "DINUTUXIMAB BETA 20MG/4,5ML FAM",
+    "forma_farmaceutica": "Frasco Ampolla",
+    "masa_valor": 20,
+    "masa_unidad": "mg",
+    "volumen_ml": 4.5,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía intravenosa",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1171191001/FT_1171191001.html",
+      "contraindicaciones": "Hipersensibilidad al principio activo o a alguno de los excipientes incluidos en la sección 6.1.\nEnfermedad de injerto contra huésped (EICH) aguda de grado 3 o 4, o crónica intensa.",
+      "interacciones": "No se han realizado estudios de interacciones. No se puede descartar un riesgo de reducción indirecta de la actividad del sistema CYP debido a concentraciones más altas de TNF-α e IL-6 y, por consiguiente, de interacciones con los medicamentos que se usen de forma concomitante.\nCorticosteroides\nDebido a su actividad inmunodepresora, no se recomienda el tratamiento concomitante con corticosteroides desde las 2 semanas anteriores al primer ciclo de tratamiento hasta 1 semana después del último ciclo de tratamiento con dinutuximab beta, excepto en situaciones potencialmente mortales.\nVacunas\nSe deben evitar las vacunas durante la administración de dinutuximab beta hasta 10 semanas después del último ciclo de tratamiento debido a la estimulación inmunitaria por medio del dinutuximab beta y al posible riesgo de reacciones adversas neurológicas raras.\nInmunoglobulina intravenosa\nNo se recomienda el uso concomitante de inmunoglobulinas intravenosas, ya que pueden interferir en la citotoxicidad dependiente del dinutuximab beta.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "morfina_10mg_1ml_ampolla",
+    "principio_activo": "Morfina",
+    "presentacion_chile": "MORFINA 10 MG/1ML SOL.INY CAJA 10 AM",
+    "forma_farmaceutica": "Ampolla",
+    "masa_valor": 10,
+    "masa_unidad": "mg",
+    "volumen_ml": 1,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía epidural, Vía intramuscular, Vía intratecal, Vía intravenosa, Vía subcutánea",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/82748/FT_82748.html",
+      "contraindicaciones": "Este medicamento está contraindicado en:\n- Hipersensibilidad al principio activo o a alguno de los excipientes incluidos en la sección 6.1.\n- Pacientes con depresión respiratoria o enfermedad respiratoria obstructiva grave.\n- Pacientes con asma bronquial agudo.\n- Pacientes tratados con inhibidores de la mono-amino-oxidasa o durante los 14 días siguientes a la suspensión del tal tratamiento.\n- Pacientes con enfermedad hepática aguda y/o grave.\n- Pacientes con lesión craneal; aumento de la presión intracraneal.\n- Pacientes en coma.\n- Pacientes con espasmos del tracto renal y biliar.\n- Pacientes con alcoholismo agudo.\n- Pacientes en riesgo de íleo paralítico.\n- Pacientes con colitis ulcerosa.\n- Pacientes en estados de shock.\n- En caso de infección en el lugar de inyección y en pacientes con alteraciones graves de la coagulación, la administración por vía epidural o intratecal está contraindicada.",
+      "interacciones": "La administración conjunta de morfina con alcohol etílico produce potenciación mutua de la toxicidad, con aumento de la depresión central.\nHay una serie de medicamentos con los que no se recomienda el uso de morfina, a menos que sea estrictamente necesario ya que puede conllevar ciertos riesgos o trastornos y en caso de emplearlos conjuntamente debe reducirse la dosis de éstos y controlar estrictamente al paciente.\nEntre estos medicamentos destacan:\n- Antidiarreicos antiperistálticos que pueden aumentar el riesgo de estreñimiento severo, así como la depresión del SNC.\n- Antihipertensivos, especialmente los bloqueantes ganglionares o diuréticos y otros medicamentos que producen hipotensión.\n- Antimuscarínicos u otros medicamentos con esta acción que aumentan el riesgo de estreñimiento severo, lo que puede ocasionar íleon paralítico y/o retención urinaria.\n- Inhibidores de la monoamino-oxidasa (IMAO) que al administrarlos junto con morfina se deben utilizar con precaución y en dosificación reducida.\n- Naltrexona, que precipita los síntomas de supresión en pacientes con dependencia física; éstos pueden aparecer a lo largo de 5 minutos después de administrar la naltrexona, persistir hasta 48 horas y ser difícilmente reversibles. Además, la naltrexona bloquea los efectos terapéuticos analgésicos. Aunque el uso de dosis aumentadas de morfina podrían superar el bloqueo de la naltrexona, no se deben utilizar ya que podrían dar lugar a un aumento y prolongación de la depresión respiratoria y colapso circulatorio.\nExiste otro grupo de medicamentos que se caracteriza por aumentar los efectos de la morfina. Por tanto, se deben ajustar las dosis de ambos en caso de administrarlos conjuntamente.\nEntre ellos cabe mencionar:\n- Medicamentos que producen depresión del SNC, ya que la administración simultánea puede ocasionar aumentos de los efectos sobre el SNC, depresión respiratoria e hipotensión. Además, el uso simultáneo puede aumentar el riesgo de habituación.\n- Bloqueantes neuromusculares y posiblemente medicamentos que tengan alguna actividad bloqueante neuromuscular, que debido a la suma de los efectos de depresión respiratoria del bloqueo neuromuscular y los efectos de depresión respiratoria central del analgésico, pueden aumentar o prolongarse la depresión (apnea) o parálisis respiratoria.\n- Analgésicos agonistas de los opiáceos, cuya administración conjunta puede causar efectos aditivos en la depresión del SNC, depresión respiratoria e hipotensión.\n- Pentazocina, nalbufina y butorfanol, que pueden dar lugar a reacciones adversas aditivas. Las dos primeras pueden además precipitar síntomas de supresión y antagonizar los efectos de analgesia y depresión del SNC.\n- Medicamentos sedantes como benzodiazepinas u otros medicamentos relacionado: el uso concomitante de opioides y sedantes como las benzodiazepinas u otros medicamentos relacionados aumenta el riesgo de sedación, depresión respiratoria, coma y muerte debido a un efecto depresor aditivo del SNC. Es necesario limitar la dosis y la duración del uso concomitante (ver sección 4.4).\nLa morfina debe utilizarse con precaución en pacientes que estén recibiendo simultáneamente otros depresores del sistema nervioso central, incluidos sedantes o hipnóticos, anestésicos generales, fenotiazinas, otros tranquilizantes, relajantes musculares, antihipertensivos, gabapentina o pregabalina y alcohol. Si estos fármacos se toman en combinación con las dosis habituales de morfina, pueden producirse efectos interactivos que den lugar a depresión respiratoria, hipotensión, sedación profunda o coma.\nHay un grupo de medicamentos que disminuyen el efecto de la morfina. Entre ellos se encuentran:\n- Buprenorfina, ya que compite en la unión a receptores μ. Aunque antagoniza los efectos de depresión respiratoria de dosis altas de morfina, puede hacer aparecer depresión respiratoria aditiva con dosis bajas de morfina.\n- Naloxona, que antagoniza los efectos analgésicos, depresores del SNC y depresores respiratorios, pudiendo además precipitar síntomas de supresión en pacientes con dependencia física si no se titula para tratar la sobredosis de morfina. Sin embargo, a dosis intravasculares bajas, la naloxona disminuye la incidencia de reacciones adversas.\n- Rifampicina puede reducir las concentraciones plasmáticas de morfina (ver sección 4.4).\nSe ha observado una exposición retrasada y reducida al tratamiento antiplaquetario con inhibidor de P2Y12 oral en pacientes con síndrome coronario agudo tratados con morfina. Esta interacción puede estar relacionada con la motilidad gastrointestinal y aplicarse a otros opioides. Se desconoce la relevancia clínica, pero los datos indican el potencial de reducción de la eficacia del inhibidor de P2Y12 en pacientes administrados conjuntamente con morfina y un inhibidor de P2Y12 (ver sección 4.4). En pacientes con síndrome coronario agudo, en los que la morfina no se puede retirar y la inhibición rápida de P2Y12 se considera crucial, se puede considerar el uso de un inhibidor de P2Y12 parenteral.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "toxina_botulinum_500ui",
+    "principio_activo": "Toxina botulinum",
+    "presentacion_chile": "TOXINA BOTULI PVO.P.SOL.INY 200A500U FAM",
+    "forma_farmaceutica": "Frasco Ampolla",
+    "masa_valor": 500,
+    "masa_unidad": "UI",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "galsulfasa_5mg_5ml",
+    "principio_activo": "Galsulfasa",
+    "presentacion_chile": "GALSULFASA 5MG/5ML SOL PERFUSIÓN IV FAM",
+    "forma_farmaceutica": "Frasco Ampolla",
+    "masa_valor": 5,
+    "masa_unidad": "mg",
+    "volumen_ml": 5,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía intravenosa",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/05324001/FT_05324001.html",
+      "contraindicaciones": "Hipersensibilidad grave o potencialmente mortal al principio activo o a alguno de los excipientes, si la hipersensibilidad no es controlable.",
+      "interacciones": "No se han realizado estudios de interacciones.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "asciminib_40mg",
+    "principio_activo": "Asciminib",
+    "presentacion_chile": "ASCIMINIB 40 MG CM REC",
+    "forma_farmaceutica": "Comprimido Recubierto",
+    "masa_valor": 40,
+    "masa_unidad": "mg",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía oral",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1221670002/FT_1221670002.html",
+      "contraindicaciones": "Hipersensibilidad al principio activo o a alguno de los excipientes incluidos en la sección 6.1.",
+      "interacciones": "Medicamentos con riesgo conocido de torsades de pointes\nSe ha de prestar precaución cuando se administre asciminib a la dosis total diaria de 80 mg con otros medicamentos con riesgo conocido de torsades de pointes, incluido entre otros, bepridil, cloroquina, claritromicina, halofantrina, haloperidol, metadona, moxifloxacino o pimozida.\nSe debe evitar la administración concomitante de 200 mg de asciminb dos veces al día con medicamentos con riesgo conocido de torsade de pointes (ver sección 5.1).\nMedicamentos que pueden aumentar las concentraciones plasmáticas de asciminib\nInhibidores potentes de CYP3A4\nSe debe tener precaución durante la administración concomitante de asciminib a 200 mg dos veces al día con inhibidores potentes de CYP3A4, incluidos, entre otros, claritromicina, telitromicina, troleandomicina, itraconazol, ketoconazol, voriconazol, ritonavir, indinavir, nelfinavir o saquinavir. No es necesario ajustar la dosis de asciminib.\nMedicamentos que pueden disminuir las concentraciones plasmáticas de asciminib\nInductores potentes de CYP3A4\nLa administración concomitante de una dosis única de 40 mg de asciminib en sujetos sanos con inductores potentes CYP3A4 (rifampicina) hizo disminuir la AUCinf en un 15 % y aumentar la Cmáx en un 9 % de asciminib. La administración concomitante de una dosis única de 200 mg de asciminib en sujetos sanos con inductores potentes CYP3A4 (fenitoína) hizo disminuir la AUCinf en un 34 % y la Cmáx en un 22 % de asciminib.\nSe debe tener precaución durante la administración concomitante de asciminib en todas las dosis recomendadas con inductores potentes de CYP3A4, incluidos, entre otros, carbamazepina, fenobarbital, fenitoína o hierba de San Juan (Hypericum perforatum), que podría disminuir la eficacia de asciminib.\nMedicamentos cuyas concentraciones plasmáticas podrían verse alteradas por asciminib\nSustratos de CYP3A4 con estrecho margen terapéutico\nLa administración concomitante de 40 mg de asciminib dos veces al día en sujetos sanos con un sustrato de CYP3A4 (midazolam) aumentó la AUCinf y Cmáx de midazolam en un 28 % y 11 %, respectivamente.\nSe debe tener precaución durante la administración concomitante de asciminib en todas las dosis recomendadas con sustratos conocidos de CYP3A4 que tienen un estrecho margen terapéutico, incluidos entre otros, fentanilo, alfentanilo, dihidroergotamina o ergotamina (ver sección 5.2). No es necesario ajustar la dosis de asciminib.\nSustratos de CYP2C9\nLa administración concomitante de 40 mg de asciminib dos veces al día en sujetos sanos con sustratos conocidos de CYP2C9 (warfarina) aumentó la AUCinf y Cmáx de la warfarina-S en un 41 % and 8 %, respectivamente.\nSe debe tener precaución durante la administración concomitante de asciminib a la dosis total diaria de 80 mg con sustratos conocidos de CYP2C9 que tienen un estrecho margen terapéutico, incluidos entre otros, fenitoína o warfarina (ver sección 5.2). No es necesario ajustar la dosis de asciminib.\nCuando se administre asciminib a 200 mg dos veces al día, se debe evitar la administración concomitante con sustratos sensibles de CYP2C9 y sustratos conocidos de CYP2C9 que tienen un margen terapéutico estrecho, considerando otras alternativas terapéuticas (ver sección 5.2). Si no se puede evitar la administración conjunta, se debe reducir la dosis del sustrato de CYP2C9. En caso de que no se pueda evitar la administración conjunta con warfarina, se recomienda aumentar la frecuencia de monitorización del Índice Internacional Normalizado (INR), ya que el efecto anticoagulante de la warfarina se podría potenciar.\nSustratos de BCRP o OATP1B\nLa administración concomitante de asciminib con un sustrato de la BCRP y OATP1B (rosuvastatina) incrementó la AUCinf de la rosuvastatina en 2,18 veces y la Cmáx en 2,82 veces en voluntarios sanos que recibieron 80 mg una vez al día.\nLa administración concomitante de 80 mg de asciminib una vez al día con un sustrato de OATP1B, CYP3A4 y P-gp (atorvastatina) incrementó la AUCinf de atorvastatina en 1,14 veces y la Cmáx en 1,24 veces en sujetos sanos. Es poco probable que ocurran interacciones clínicamente relevantes entre asciminib y los sustratos de OATP1B.\nSe debe tener precaución cuando se administra concomitante asciminib en todas las dosis recomendadas con sustratos de BCRP, incluidos, entre otros, sulfasalazina, metotrexato y rosuvastatina. Debe consultarse la ficha técnica de los medicamentos pertinentes para obtener recomendaciones sobre la reducción de la dosis.\nSustratos de la P-gp con estrecho margen terapéutico\nLa administración concomitante de asciminib con un sustrato de la P-gp (digoxina) incrementó la Cmáx en 1,30 veces y la AUCinf en 1,18 veces de digoxina en sujetos sanos que recibieron 80 mg una vez al día.\nSe debe tener precaución al administrar de forma concomitante asciminib a dosis de 200 mg dos veces al día con sustratos de la P-gp que presentan un margen terapéutico estrecho incluidos, entre otros, digoxina, dabigatrán y colchicina. No es necesario ajustar la dosis de asciminib. Debe consultarse la ficha técnica de los medicamentos pertinentes para obtener recomendaciones sobre la reducción de la dosis.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "ioduro_131_i_131_solucion_oral_10mci",
+    "principio_activo": "Ioduro-131 / I-131 solucion oral",
+    "presentacion_chile": "IODURO-131/I-131 SOLUCION ORAL 10 MCI",
+    "forma_farmaceutica": "Solución",
+    "masa_valor": 10,
+    "masa_unidad": "mCi",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "ioduro_131_i_131_solucion_oral_20mci",
+    "principio_activo": "Ioduro-131 / I-131 solucion oral",
+    "presentacion_chile": "IODURO-131/I-131 SOLUCION ORAL 20 MCI",
+    "forma_farmaceutica": "Solución",
+    "masa_valor": 20,
+    "masa_unidad": "mCi",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "ioduro_131_i_131_solucion_oral_30mci",
+    "principio_activo": "Ioduro-131 / I-131 solucion oral",
+    "presentacion_chile": "IODURO-131/I-131 SOLUCION ORAL 30 MCI",
+    "forma_farmaceutica": "Solución",
+    "masa_valor": 30,
+    "masa_unidad": "mCi",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "ioduro_131_i_131_solucion_oral_50mci",
+    "principio_activo": "Ioduro-131 / I-131 solucion oral",
+    "presentacion_chile": "IODURO-131/I-131 SOLUCION ORAL 50 MCI",
+    "forma_farmaceutica": "Solución",
+    "masa_valor": 50,
+    "masa_unidad": "mCi",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "ioduro_131_i_131_solucion_oral_100mci",
+    "principio_activo": "Ioduro-131 / I-131 solucion oral",
+    "presentacion_chile": "IODURO-131/I-131 SOLUCION ORAL 100 MCI",
+    "forma_farmaceutica": "Solución",
+    "masa_valor": 100,
+    "masa_unidad": "mCi",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "ioduro_131_i_131_solucion_oral_150mci",
+    "principio_activo": "Ioduro-131 / I-131 solucion oral",
+    "presentacion_chile": "IODURO-131/I-131 SOLUCION ORAL 150 MCI",
+    "forma_farmaceutica": "Solución",
+    "masa_valor": 150,
+    "masa_unidad": "mCi",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "ioduro_131_i_131_solucion_oral_200mci",
+    "principio_activo": "Ioduro-131 / I-131 solucion oral",
+    "presentacion_chile": "IODURO-131/I-131 SOLUCION ORAL 200 MCI",
+    "forma_farmaceutica": "Solución",
+    "masa_valor": 200,
+    "masa_unidad": "mCi",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "bevacizumab_100mg_4ml_frasco_ampolla",
+    "principio_activo": "Bevacizumab",
+    "presentacion_chile": "MCT BEVACIZUMAB 100MG/4ML FAM (AVASTIN)",
+    "forma_farmaceutica": "Frasco Ampolla",
+    "masa_valor": 100,
+    "masa_unidad": "mg",
+    "volumen_ml": 4,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía intravenosa",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1201509001/FT_1201509001.html",
+      "contraindicaciones": "• Hipersensibilidad al principio activo o a alguno de los excipientes incluidos en la sección 6.1.\n• Hipersensibilidad a productos derivados de células de ovario de hámster chino (CHO) o a otros anticuerpos recombinantes humanos o humanizados.\n• Embarazo (ver sección 4.6).",
+      "interacciones": "Efecto de agentes antineoplásicos en la farmacocinética de bevacizumab\nNo se observaron interacciones clínicamente relevantes en la farmacocinética de bevacizumab con la administración concomitante de quimioterapia según los resultados del análisis farmacocinético poblacional. En los pacientes tratados con bevacizumab en monoterapia no hubo diferencias estadísticamente significativas ni clínicamente relevantes en el aclaramiento de bevacizumab en comparación con los pacientes tratados con bevacizumab en combinación con interferón alfa 2a, erlotinib o quimioterapias (IFL, 5-FU/LV, carboplatino/paclitaxel, capecitabina, doxorubicina o cisplatino/gemcitabina).\nEfecto de bevacizumab en la farmacocinética de otros agentes antineoplásicos\nNo se observaron interacciones clínicamente relevantes de bevacizumab en la farmacocinética de la administración concomitante de interferón alfa 2a, erlotinib (y su metabolito activo OSI-420), o quimioterapia con irinotecán (y su metabolito activo SN38), capecitabina, oxiplatino (que se determinó midiendo los niveles de platino libre y total) y cisplatino. No se pudieron extraer conclusiones del efecto de bevacizumab en la farmacocinética de gemcitabina.\nCombinación de bevacizumab y maleato de sunitinib\nEn dos ensayos clínicos de carcinoma de células renales metastásico, se notificó anemia hemolítica microangiopática (AHMA) en 7 de 19 pacientes tratados con la combinación de bevacizumab (10 mg/kg cada dos semanas) y maleato de sunitinib (50 mg diarios).\nLa AHMA es un trastorno hemolítico que se puede presentar con fragmentación de glóbulos rojos, anemia y trombocitopenia. Además, en algunos de los pacientes se observó hipertensión (incluyendo crisis hipertensiva), creatinina elevada y síntomas neurológicos. Todos estos acontecimientos fueron reversibles tras la retirada de bevacizumab y maleato de sunitinib (ver Hipertensión, Proteinuria y Síndrome de Encefalopatía Reversible Posterior en la sección 4.4).\nCombinación con tratamientos basados en platino o taxanos (ver secciones 4.4 y 4.8)\nSe ha observado un aumento en las tasas de neutropenia grave, neutropenia febril, o infección con o sin neutropenia grave (incluyendo algunos casos mortales), principalmente en pacientes que recibieron tratamientos basados en platino o taxanos en el CPNM o CMm.\nRadioterapia\nNo se han establecido la seguridad y la eficacia de la administración concomitante de radioterapia y bevacizumab.\nAnticuerpos monoclonales dirigidos al EGFR en combinación con diferentes regímenes de bevacizumab\nNo se han realizado estudios de interacción. Para el tratamiento del CCRm los anticuerpos monoclonales dirigidos al EGFR no se deben administrar en combinación con regímenes de quimioterapia que contengan bevacizumab. Los resultados de dos estudios aleatorizados de fase III, PACCE y CAIRO-2, en pacientes con CCRm, sugieren que el uso de anticuerpos monoclonales anti-EGFR, panitumumab y cetuximab, respectivamente, en combinación con bevacizumab más quimioterapia, se asocia a un descenso de la SLP y/o de la SG y con un incremento de la toxicidad, si se compara con bevacizumab más regímenes de quimioterapia solo.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "vac_pneumococica_conjugada",
+    "principio_activo": "Vac pneumococica conjugada",
+    "presentacion_chile": "VAC PNEUMOCOCICA CONJUGA 20 MONO JRP/FAM",
+    "forma_farmaceutica": "Jeringa Prellenada / Frasco Ampolla",
+    "masa_valor": null,
+    "masa_unidad": null,
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "ipilimumab_50mg_10ml",
+    "principio_activo": "Ipilimumab",
+    "presentacion_chile": "IPILIMUMAB 50MG/10ML SOL.INY.IV FAM 10ML",
+    "forma_farmaceutica": "Frasco Ampolla",
+    "masa_valor": 50,
+    "masa_unidad": "mg",
+    "volumen_ml": 10,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía intravenosa",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/11698001/FT_11698001.html",
+      "contraindicaciones": "Hipersensibilidad al principio activo o a alguno de los excipientes incluidos en la sección 6.1.",
+      "interacciones": "Ipilimumab es un anticuerpo monoclonal humano que no se metaboliza por las enzimas del citocromo P450 (CYP) u otras enzimas metabolizadoras de medicamentos.\nSe realizó un estudio de interacción en adultos de medicamentos con ipilimumab administrado solo o en combinación con quimioterapia (dacarbacina o paclitaxel/carboplatino) para evaluar la interacción con las isoenzimas CYP (concretamente CYP1A2, CYP2E1, CYP2C8, y CYP3A4) en pacientes con melanoma avanzado naive a cualquier tratamiento. No se observaron interacciones farmacocinéticas relevantes entre ipilimumab y paclitaxel/carboplatino, dacarbacina o su metabolito, 5‑aminoimidazol‑4‑carboxamida (AIC).\nOtras formas de interacción\nCorticoesteroides\nSe debe evitar el uso de corticoesteroides sistémicos en el nivel basal, antes de comenzar el tratamiento con ipilimumab, debido a su posible interferencia con la actividad farmacodinámica y la eficacia de ipilimumab. Sin embargo, se pueden utilizar corticoesteroides sistémicos u otros inmunosupresores una vez iniciado el tratamiento con ipilimumab para tratar reacciones adversas relacionadas con el sistema inmunitario. El uso de corticoesteroides sistémicos después de comenzar el tratamiento con ipilimumab no parece alterar la eficacia de ipilimumab.\nAnticoagulantes\nEs conocido que el uso de anticoagulantes aumenta el riesgo de hemorragia gastrointestinal. Puesto que la hemorragia gastrointestinal es una reacción adversa de ipilimumab (ver sección 4.8), los pacientes que requieran tratamiento anticoagulante concomitante deberían monitorizarse cuidadosamente.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "taliglucerasa_alfa_200ui",
+    "principio_activo": "Taliglucerasa alfa",
+    "presentacion_chile": "TALIGLUCERASA ALFA 200 UI FAM",
+    "forma_farmaceutica": "Frasco Ampolla",
+    "masa_valor": 200,
+    "masa_unidad": "UI",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Parenteral",
+      "url_ficha_tecnica": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=B-2512%2F25",
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": "ISP (Chile)"
+    }
+  },
+  {
+    "id": "etambutol_clorhidrato_100mg",
+    "principio_activo": "Etambutol clorhidrato",
+    "presentacion_chile": "ETAMBUTOL CLORHIDRATO 100 MG CM DISPERSA",
+    "forma_farmaceutica": "Comprimido",
+    "masa_valor": 100,
+    "masa_unidad": "mg",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "levofloxacino_100mg",
+    "principio_activo": "Levofloxacino",
+    "presentacion_chile": "LEVOFLOXACINO 100 MG CM DISPERSABLE",
+    "forma_farmaceutica": "Comprimido",
+    "masa_valor": 100,
+    "masa_unidad": "mg",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía oral",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/75614/FT_75614.html",
+      "contraindicaciones": "Levofloxacino comprimidos no se debe usar:\n- en pacientes con hipersensibilidad al principio activo u otras quinolonas o a alguno de los excipientes incluidos en la sección 6.1,\n- en pacientes con epilepsia,\n- en pacientes con antecedentes de trastornos del tendón relacionados con la administración de fluoroquinolonas,\n- en niños o adolescentes en fase de crecimiento,\n- durante el embarazo,\n- en mujeres en periodo de lactancia.",
+      "interacciones": "Efectos de otros medicamentos sobre levofloxacino\nSales de hierro, sales de zinc, antiácidos que contienen magnesio o aluminio, didanosina\nLa absorción de levofloxacino disminuye significativamente cuando se administran concomitantemente con levofloxacino comprimidos, sales de hierro o antiácidos que contienen magnesio o aluminio, o didanosina (solo formulaciones de didanosina con aluminio o magnesio que contengan agentes tampón). La administración concomitante de fluoroquinolonas con multivitamínicos que contienen zinc parece reducir la absorción de las mismas por vía oral. Se recomienda que no se tomen preparados que contengan cationes divalentes o trivalentes, como sales de hierro, sales de zinc o antiácidos que contengan magnesio o aluminio, o didanosina (solo formulaciones de didanosina con aluminio o magnesio que contengan agentes tampón) durante las 2 horas anteriores o posteriores a la administración de levofloxacino comprimidos (ver sección 4.2). Las sales de calcio tienen un efecto mínimo en la absorción oral de levofloxacino.\nSucralfato\nLa biodisponibilidad de levofloxacino comprimidos disminuye significativamente cuando se administra junto a sucralfato. En caso de que el paciente deba recibir ambos medicamentos sucralfato y levofloxacino, se recomienda administrar el sucralfato 2 horas después de la administración de levofloxacino comprimidos (ver sección 4.2).\nTeofilina, fenbufeno o medicamentos antiinflamatorios no esteroideos similares\nNo se hallaron interacciones farmacocinéticas entre levofloxacino y teofilina en ningún estudio clínico. Sin embargo, puede producirse una marcada disminución del umbral convulsivo cerebral cuando se administran concomitantemente quinolonas con teofilina, con medicamentos antiinflamatorios no esteroideos, o con otros agentes que disminuyen dicho umbral.\nLas concentraciones de levofloxacino fueron aproximadamente un 13% más elevadas en presencia de fenbufeno que cuando se administró levofloxacino solo.\nProbenecid y cimetidina\nProbenecid y cimetidina tienen un efecto estadísticamente significativo en la eliminación de levofloxacino. El aclaramiento renal de levofloxacino se redujo por cimetidina (24%) y probenecid (34%). Esto se debe a que ambos medicamentos pueden bloquear la secreción tubular renal de levofloxacino. No obstante, para las dosis probadas en el estudio, las diferencias estadísticamente significativas en la cinética probablemente sean de escasa relevancia clínica.\nSe debe tener precaución al administrar levofloxacino conjuntamente con medicamentos que afecten a la secreción tubular renal como probenecid y cimetidina, especialmente en pacientes con alteraciones de la función renal.\nOtra información relevante\nEstudios de farmacología clínica han demostrado que la farmacocinética de levofloxacino no se vió afectada en ningún grado clínicamente relevante cuando se administraba levofloxacino junto con los siguientes medicamentos: carbonato cálcico, digoxina, glibenclamida, ranitidina.\nEfecto de levofloxacino sobre otros medicamentos\nCiclosporina\nLa semivida de ciclosporina se incrementó en un 33%, cuando se administró conjuntamente con levofloxacino.\nAntagonistas de la vitamina K\nSe han notificado incrementos en las pruebas de coagulación (PT/INR) y/o sangrado que pueden ser graves, en pacientes tratados con levofloxacino en combinación con un antagonista de la vitamina K (p. ej. warfarina). Por lo tanto, se deben controlar las pruebas de coagulación en aquellos pacientes que estén en tratamiento con antagonistas de la vitamina K (ver sección 4.4).\nMedicamentos con capacidad de prolongar el intervalo QT\nLevofloxacino, así como otras fluoroquinolonas, se deben usar con precaución en pacientes que estén recibiendo otros medicamentos que prolonguen el intervalo QT (p. ej. antiarrítmicos Clase IA y III, antidepresivos tricíclicos, macrólidos, antipsicóticos) (ver sección 4.4 Prolongación del intervalo QT).\nOtra información relevante\nEn un estudio de interacción farmacocinética, levofloxacino no afectó a la farmacocinética de teofilina (sustrato de sondeo para CYP1A2), lo cual indica que levofloxacino no es un inhibidor de CYP1A2.\nOtras formas de interacción\nAlimentos\nNo se producen interacciones clínicamente relevantes con los alimentos. Por tanto, levofloxacino comprimidos puede administrarse sin necesidad de tener en cuenta la ingesta de alimentos.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "rifapentina_150mg_comprimido",
+    "principio_activo": "Rifapentina",
+    "presentacion_chile": "RIFAPENTINA 150 MG CM DISPERSABLE",
+    "forma_farmaceutica": "Comprimido",
+    "masa_valor": 150,
+    "masa_unidad": "mg",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "ioduro_131_i_131_capsula_40mci",
+    "principio_activo": "Ioduro-131 / I-131 capsula",
+    "presentacion_chile": "IODURO-131/I-131 CAPSULA 40 MCI",
+    "forma_farmaceutica": "Cápsula",
+    "masa_valor": 40,
+    "masa_unidad": "mCi",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "ioduro_131_i_131_capsula_60mci",
+    "principio_activo": "Ioduro-131 / I-131 capsula",
+    "presentacion_chile": "IODURO-131/I-131 CAPSULA 60 MCI",
+    "forma_farmaceutica": "Cápsula",
+    "masa_valor": 60,
+    "masa_unidad": "mCi",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "ioduro_131_i_131_capsula_70mci",
+    "principio_activo": "Ioduro-131 / I-131 capsula",
+    "presentacion_chile": "IODURO-131/I-131 CAPSULA 70 MCI",
+    "forma_farmaceutica": "Cápsula",
+    "masa_valor": 70,
+    "masa_unidad": "mCi",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "ioduro_131_i_131_capsula_80mci",
+    "principio_activo": "Ioduro-131 / I-131 capsula",
+    "presentacion_chile": "IODURO-131/I-131 CAPSULA 80 MCI",
+    "forma_farmaceutica": "Cápsula",
+    "masa_valor": 80,
+    "masa_unidad": "mCi",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "ioduro_131_i_131_capsula_110mci",
+    "principio_activo": "Ioduro-131 / I-131 capsula",
+    "presentacion_chile": "IODURO-131/I-131 CAPSULA 110 MCI",
+    "forma_farmaceutica": "Cápsula",
+    "masa_valor": 110,
+    "masa_unidad": "mCi",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "ioduro_131_i_131_capsula_120mci",
+    "principio_activo": "Ioduro-131 / I-131 capsula",
+    "presentacion_chile": "IODURO-131/I-131 CAPSULA 120 MCI",
+    "forma_farmaceutica": "Cápsula",
+    "masa_valor": 120,
+    "masa_unidad": "mCi",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "ioduro_131_i_131_capsula_130mci",
+    "principio_activo": "Ioduro-131 / I-131 capsula",
+    "presentacion_chile": "IODURO-131/I-131 CAPSULA 130 MCI",
+    "forma_farmaceutica": "Cápsula",
+    "masa_valor": 130,
+    "masa_unidad": "mCi",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "ioduro_131_i_131_capsula_140mci",
+    "principio_activo": "Ioduro-131 / I-131 capsula",
+    "presentacion_chile": "IODURO-131/I-131 CAPSULA 140 MCI",
+    "forma_farmaceutica": "Cápsula",
+    "masa_valor": 140,
+    "masa_unidad": "mCi",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "adalimumab_40mg_jeringa_prellenada_2",
+    "principio_activo": "Adalimumab",
+    "presentacion_chile": "MCT ADALIMUMAB 40MG S.I.JRP/AUT(YUFLIMA)",
+    "forma_farmaceutica": "Jeringa Prellenada",
+    "masa_valor": 40,
+    "masa_unidad": "mg",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía subcutánea",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1161164010/FT_1161164010.html",
+      "contraindicaciones": "Hipersensibilidad al principio activo o a alguno de los excipientes, incluidos en la sección 6.1.\nTuberculosis activa u otras infecciones graves tales como sepsis, e infecciones oportunistas (ver sección 4.4).\nInsuficiencia cardiaca moderada a grave (NYHA clases III/IV) (ver sección 4.4).",
+      "interacciones": "Adalimumab ha sido estudiado en pacientes con artritis reumatoide, artritis idiopática juvenil poliarticular y artritis psoriásica tratados con adalimumab tanto en monoterapia como con metotrexato de forma concomitante. Cuando se administró adalimumab junto con metotrexato, la formación de anticuerpos fue inferior en comparación con el uso como monoterapia. La administración de adalimumab sin metotrexato resultó en un incremento de la formación de anticuerpos, del aclaramiento y redujo la eficacia de adalimumab (ver sección 5.1).\nLa administración conjunta de AMGEVITA y anakinra no está recomendada (ver sección 4.4 “Administración concomitante de FAMEs biológicos o antagonistas del TNF”).\nLa administración conjunta de AMGEVITA y abatacept no está recomendada (ver sección 4.4 “Administración concomitante de FAMEs biológico o un antagonistas del TNF”).",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "atezolizumab_1875mg",
+    "principio_activo": "Atezolizumab",
+    "presentacion_chile": "ATEZOLIZUMAB 1875 MG SOL.INY SUBCUT FAM",
+    "forma_farmaceutica": "Frasco Ampolla",
+    "masa_valor": 1875,
+    "masa_unidad": "mg",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía intravenosa",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1171220001/FT_1171220001.html",
+      "contraindicaciones": "Hipersensibilidad a atezolizumab o a cualquiera de los excipientes incluidos en la sección 6.1.",
+      "interacciones": "No se han realizado estudios formales de interacciones farmacocinéticas con atezolizumab. Como atezolizumab se elimina de la circulación mediante catabolismo, no se esperan interacciones metabólicas medicamentosas.\nSe debe evitar el uso de corticoesteroides sistémicos o de inmunosupresores antes de comenzar el tratamiento con atezolizumab, debido a su posible interferencia con la actividad farmacodinámica y la eficacia de atezolizumab. Sin embargo, se pueden utilizar corticoesteroides sistémicos u otros inmunosupresores para tratar las reacciones adversas inmunomediadas, después de comenzar el tratamiento con atezolizumab (ver sección 4.4).",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "etinilestradiol_etonogestrel_anillo_vaginal",
+    "principio_activo": "Etinilestradiol / Etonogestrel anillo vaginal",
+    "presentacion_chile": "ETINILESTRADIOL/ETONOGEST ANILLO VAGINAL",
+    "forma_farmaceutica": "Sobre",
+    "masa_valor": null,
+    "masa_unidad": null,
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "flufenazina_25mg_1ml",
+    "principio_activo": "Flufenazina",
+    "presentacion_chile": "FLUFENAZINA 25 MG/1 ML SOL. INY. AM",
+    "forma_farmaceutica": "Ampolla",
+    "masa_valor": 25,
+    "masa_unidad": "mg",
+    "volumen_ml": 1,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Im",
+      "url_ficha_tecnica": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-27197%2F22",
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": "ISP (Chile)"
+    }
+  },
+  {
+    "id": "tocilizumab_400mg_20ml_frasco_ampolla",
+    "principio_activo": "Tocilizumab",
+    "presentacion_chile": "MCT TOCILIZUMAB 400 MG/20 ML (ACTEMRA)",
+    "forma_farmaceutica": "Frasco Ampolla",
+    "masa_valor": 400,
+    "masa_unidad": "mg",
+    "volumen_ml": 20,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía subcutánea",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1241896007/FT_1241896007.html",
+      "contraindicaciones": "Hipersensibilidad al principio activo o a alguno de los excipientes incluidos en la sección 6.1.\nInfecciones graves y activas (ver sección 4.4).",
+      "interacciones": "Los ensayos de interacciones se han realizado sólo en adultos.\nLa administración simultánea de una dosis única de 10 mg/kg de tocilizumab con 10-25 mg de MTX una vez por semana no tuvo efecto clínicamente significativo en la exposición al MTX.\nLos análisis farmacocinéticos de la población no revelaron ningún efecto en el aclaramiento de tocilizumab con MTX, AINEs o corticosteroides en pacientes con AR. En pacientes con ACG, no se observaron efectos de dosis acumuladas de corticosteroides durante la exposición a tocilizumab.\nLa expresión de las enzimas CYP450 hepáticas se suprime por las citocinas, como la IL-6, que estimulan la inflamación crónica. Así pues, la expresión de CYP450 puede revertirse cuando se introduce un tratamiento potente inhibidor de las citocinas, como tocilizumab.\nLos ensayos in vitro con hepatocitos humanos cultivados demostraron que la IL-6 produjo una reducción de la expresión de enzimas CYP1A2, CYP2C9, CYP2C19 y CYP3A4. Tocilizumab regulariza la expresión de estas enzimas.\nUna semana después de la administración de una dosis única de tocilizumab, en un ensayo realizado en pacientes con AR, los niveles de simvastatina (CYP3A4) disminuyeron en un 57 %, a niveles similares o ligeramente superiores a los observados en sujetos sanos.\nCuando se comienza o se detiene el tratamiento con tocilizumab, se debe vigilar a los pacientes que toman medicamentos que se ajustan individualmente y se metabolizan mediante CYP450, 3A4, 1A2, 2C9 (p. ej., metilprednisolona, dexametasona, (con la posibilidad de padecer el síndrome de abstinencia de los glucocorticoides orales), atorvastatina, antagonistas del canal del calcio, teofilina, warfarina, fenprocumona, fenitoína, ciclosporina o benzodiazepinas), porque puede ser necesario un aumento de dosis para mantener el efecto terapéutico. Dada la larga semivida de eliminación (t1/2), el efecto de tocilizumab sobre la actividad del enzima CYP450, podría persistir durante varias semanas después de suspender el tratamiento.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "tocilizumab_80mg_4ml_frasco_ampolla_ampolla",
+    "principio_activo": "Tocilizumab",
+    "presentacion_chile": "MCT TOCILIZUMAB 80 MG/4 ML (ACTEMRA)",
+    "forma_farmaceutica": "Frasco Ampolla / Ampolla",
+    "masa_valor": 80,
+    "masa_unidad": "mg",
+    "volumen_ml": 4,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía subcutánea",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1241896007/FT_1241896007.html",
+      "contraindicaciones": "Hipersensibilidad al principio activo o a alguno de los excipientes incluidos en la sección 6.1.\nInfecciones graves y activas (ver sección 4.4).",
+      "interacciones": "Los ensayos de interacciones se han realizado sólo en adultos.\nLa administración simultánea de una dosis única de 10 mg/kg de tocilizumab con 10-25 mg de MTX una vez por semana no tuvo efecto clínicamente significativo en la exposición al MTX.\nLos análisis farmacocinéticos de la población no revelaron ningún efecto en el aclaramiento de tocilizumab con MTX, AINEs o corticosteroides en pacientes con AR. En pacientes con ACG, no se observaron efectos de dosis acumuladas de corticosteroides durante la exposición a tocilizumab.\nLa expresión de las enzimas CYP450 hepáticas se suprime por las citocinas, como la IL-6, que estimulan la inflamación crónica. Así pues, la expresión de CYP450 puede revertirse cuando se introduce un tratamiento potente inhibidor de las citocinas, como tocilizumab.\nLos ensayos in vitro con hepatocitos humanos cultivados demostraron que la IL-6 produjo una reducción de la expresión de enzimas CYP1A2, CYP2C9, CYP2C19 y CYP3A4. Tocilizumab regulariza la expresión de estas enzimas.\nUna semana después de la administración de una dosis única de tocilizumab, en un ensayo realizado en pacientes con AR, los niveles de simvastatina (CYP3A4) disminuyeron en un 57 %, a niveles similares o ligeramente superiores a los observados en sujetos sanos.\nCuando se comienza o se detiene el tratamiento con tocilizumab, se debe vigilar a los pacientes que toman medicamentos que se ajustan individualmente y se metabolizan mediante CYP450, 3A4, 1A2, 2C9 (p. ej., metilprednisolona, dexametasona, (con la posibilidad de padecer el síndrome de abstinencia de los glucocorticoides orales), atorvastatina, antagonistas del canal del calcio, teofilina, warfarina, fenprocumona, fenitoína, ciclosporina o benzodiazepinas), porque puede ser necesario un aumento de dosis para mantener el efecto terapéutico. Dada la larga semivida de eliminación (t1/2), el efecto de tocilizumab sobre la actividad del enzima CYP450, podría persistir durante varias semanas después de suspender el tratamiento.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "tocilizumab_162mg_0_9ml_jeringa_prellenada_autoinyector",
+    "principio_activo": "Tocilizumab",
+    "presentacion_chile": "MCT TOCILIZUMAB 162 MG/0,9 ML (ACTEMRA)",
+    "forma_farmaceutica": "Jeringa Prellenada / Autoinyector",
+    "masa_valor": 162,
+    "masa_unidad": "mg",
+    "volumen_ml": 0.9,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía subcutánea",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1241896007/FT_1241896007.html",
+      "contraindicaciones": "Hipersensibilidad al principio activo o a alguno de los excipientes incluidos en la sección 6.1.\nInfecciones graves y activas (ver sección 4.4).",
+      "interacciones": "Los ensayos de interacciones se han realizado sólo en adultos.\nLa administración simultánea de una dosis única de 10 mg/kg de tocilizumab con 10-25 mg de MTX una vez por semana no tuvo efecto clínicamente significativo en la exposición al MTX.\nLos análisis farmacocinéticos de la población no revelaron ningún efecto en el aclaramiento de tocilizumab con MTX, AINEs o corticosteroides en pacientes con AR. En pacientes con ACG, no se observaron efectos de dosis acumuladas de corticosteroides durante la exposición a tocilizumab.\nLa expresión de las enzimas CYP450 hepáticas se suprime por las citocinas, como la IL-6, que estimulan la inflamación crónica. Así pues, la expresión de CYP450 puede revertirse cuando se introduce un tratamiento potente inhibidor de las citocinas, como tocilizumab.\nLos ensayos in vitro con hepatocitos humanos cultivados demostraron que la IL-6 produjo una reducción de la expresión de enzimas CYP1A2, CYP2C9, CYP2C19 y CYP3A4. Tocilizumab regulariza la expresión de estas enzimas.\nUna semana después de la administración de una dosis única de tocilizumab, en un ensayo realizado en pacientes con AR, los niveles de simvastatina (CYP3A4) disminuyeron en un 57 %, a niveles similares o ligeramente superiores a los observados en sujetos sanos.\nCuando se comienza o se detiene el tratamiento con tocilizumab, se debe vigilar a los pacientes que toman medicamentos que se ajustan individualmente y se metabolizan mediante CYP450, 3A4, 1A2, 2C9 (p. ej., metilprednisolona, dexametasona, (con la posibilidad de padecer el síndrome de abstinencia de los glucocorticoides orales), atorvastatina, antagonistas del canal del calcio, teofilina, warfarina, fenprocumona, fenitoína, ciclosporina o benzodiazepinas), porque puede ser necesario un aumento de dosis para mantener el efecto terapéutico. Dada la larga semivida de eliminación (t1/2), el efecto de tocilizumab sobre la actividad del enzima CYP450, podría persistir durante varias semanas después de suspender el tratamiento.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "tocilizumab_200mg_10ml_frasco_ampolla",
+    "principio_activo": "Tocilizumab",
+    "presentacion_chile": "MCT TOCILIZUMAB 200 MG/10 ML (ACTEMRA)",
+    "forma_farmaceutica": "Frasco Ampolla",
+    "masa_valor": 200,
+    "masa_unidad": "mg",
+    "volumen_ml": 10,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía subcutánea",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1241896007/FT_1241896007.html",
+      "contraindicaciones": "Hipersensibilidad al principio activo o a alguno de los excipientes incluidos en la sección 6.1.\nInfecciones graves y activas (ver sección 4.4).",
+      "interacciones": "Los ensayos de interacciones se han realizado sólo en adultos.\nLa administración simultánea de una dosis única de 10 mg/kg de tocilizumab con 10-25 mg de MTX una vez por semana no tuvo efecto clínicamente significativo en la exposición al MTX.\nLos análisis farmacocinéticos de la población no revelaron ningún efecto en el aclaramiento de tocilizumab con MTX, AINEs o corticosteroides en pacientes con AR. En pacientes con ACG, no se observaron efectos de dosis acumuladas de corticosteroides durante la exposición a tocilizumab.\nLa expresión de las enzimas CYP450 hepáticas se suprime por las citocinas, como la IL-6, que estimulan la inflamación crónica. Así pues, la expresión de CYP450 puede revertirse cuando se introduce un tratamiento potente inhibidor de las citocinas, como tocilizumab.\nLos ensayos in vitro con hepatocitos humanos cultivados demostraron que la IL-6 produjo una reducción de la expresión de enzimas CYP1A2, CYP2C9, CYP2C19 y CYP3A4. Tocilizumab regulariza la expresión de estas enzimas.\nUna semana después de la administración de una dosis única de tocilizumab, en un ensayo realizado en pacientes con AR, los niveles de simvastatina (CYP3A4) disminuyeron en un 57 %, a niveles similares o ligeramente superiores a los observados en sujetos sanos.\nCuando se comienza o se detiene el tratamiento con tocilizumab, se debe vigilar a los pacientes que toman medicamentos que se ajustan individualmente y se metabolizan mediante CYP450, 3A4, 1A2, 2C9 (p. ej., metilprednisolona, dexametasona, (con la posibilidad de padecer el síndrome de abstinencia de los glucocorticoides orales), atorvastatina, antagonistas del canal del calcio, teofilina, warfarina, fenprocumona, fenitoína, ciclosporina o benzodiazepinas), porque puede ser necesario un aumento de dosis para mantener el efecto terapéutico. Dada la larga semivida de eliminación (t1/2), el efecto de tocilizumab sobre la actividad del enzima CYP450, podría persistir durante varias semanas después de suspender el tratamiento.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "vac_pneumococica_conjugada_jeringa_prellenada_frasco_ampolla",
+    "principio_activo": "Vac pneumococica conjugada",
+    "presentacion_chile": "VAC PNEUMOCOCICA CONJUGA 21 MONO JRP/FAM",
+    "forma_farmaceutica": "Jeringa Prellenada / Frasco Ampolla",
+    "masa_valor": null,
+    "masa_unidad": null,
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "vacuna_covid_19_arnm_monod",
+    "principio_activo": "Vacuna covid-19 arnm monod",
+    "presentacion_chile": "VACUNA COVID-19 ARNM MONOD FAM/JPR",
+    "forma_farmaceutica": "Frasco Ampolla / Jeringa Prellenada",
+    "masa_valor": null,
+    "masa_unidad": null,
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "acido_valproico_250mg",
+    "principio_activo": "Acido valproico",
+    "presentacion_chile": "ACIDO VALPROICO 250 MG CM REC ENT",
+    "forma_farmaceutica": "Comprimido Recubierto",
+    "masa_valor": 250,
+    "masa_unidad": "mg",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía oral",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/84517/FT_84517.html",
+      "contraindicaciones": "Ácido valproico está contraindicado en las siguientes situaciones:\n• Hipersensibilidad al principio activo o a alguno de los excipientes incluidos en la sección 6.1.\n• Hepatitis aguda o crónica.\n• Antecedentes personales o familiares de hepatitis grave, especialmente la relacionada con fármacos.\n• Porfiria hepática.\n• Pacientes con trastornos del ciclo de la urea (ver sección 4.4).\n• Síndrome hepático o pancreático.\n• Valproato está contraindicado en las siguientes situaciones en pacientes con trastornos mitocondriales conocidos causados por mutaciones en el gen nuclear que codifica la enzima mitocondrial polimerasa γ (POLG), p. ej., el síndrome de Alpers-Huttenlocher, y en niños menores de 2 años en los que se sospecha que padecen un trastorno relacionado con la POLG (ver sección 4.4).\n- En pacientes con deficiencia sistémica primaria de carnitina sin corregir (ver sección 4.4 “Pacientes con riesgo de hipocarnitinemia”).\nTratamiento de la epilepsia\n• En el embarazo, a menos que no exista otro tratamiento alternativo adecuado (ver las secciones 4.4 y 4.6).\n• En mujeres en edad fértil, a menos que se cumplan las condiciones del Plan de Prevención de Embarazos (ver las secciones 4.4 y 4.6).\nTratamiento del trastorno bipolar\n• En el embarazo (ver las secciones 4.4 y 4.6).\n• En mujeres en edad fértil, a menos que se cumplan las condiciones del Plan de Prevención de Embarazos (ver las secciones 4.4 y 4.6).",
+      "interacciones": "Efecto de valproato sobre otros medicamentos\nAntipsicóticos, inhibidores de la MAO, antidepresivos y benzodiazepinas\nValproato sódico puede potenciar el efecto de otros psicotrópicos, como antipsicóticos, inhibidores de la MAO, antidepresivos y benzodiazepinas; se recomienda control clínico y un posible ajuste de la dosis.\nLitio\nValproato sódico no tiene efecto sobre los niveles séricos de litio.\nFenobarbital\nValproato sódico incrementa las concentraciones plasmáticas de fenobarbital (debido a la inhibición del catabolismo hepático), con posible aparición de sedación, sobre todo en niños. Por lo tanto, es necesario un control clínico durante los 15 primeros días del tratamiento combinado, con una reducción inmediata de la dosis de fenobarbital ante los primeros signos de sedación, y determinación de las concentraciones plasmáticas de fenobarbital, cuando proceda.\nPrimidona\nValproato sódico aumenta las concentraciones plasmáticas de primidona con intensificación de sus efectos adversos (como sedación). Estos síntomas desaparecen en el tratamiento a largo plazo. Se debe realizar un control clínico, ajustando la dosis de primidona cuando sea necesario, sobre todo al comienzo del tratamiento combinado.\nFenitoína\nValproato sódico reduce la concentración plasmática total de fenitoína. Incrementa la forma libre de fenitoína, dando lugar a posibles síntomas de sobredosis (ácido valproico desplaza a fenitoína de sus lugares de unión a las proteínas plasmáticas y reduce su catabolismo hepático). Po lo tanto, se recomienda el control clínico. Cuando se determinen las concentraciones plasmáticas de fenitoína se debe evaluar la forma libre.\nCarbamazepina\nSe ha notificado toxicidad clínica con la administración conjunta de valproato y carbamazepina, ya que valproato puede potenciar los efectos tóxicos de la carbamazepina. Se recomienda control clínico, sobre todo al comienzo del tratamiento combinado, con ajuste de dosis cuando proceda.\nLamotrigina\nValproato sódico reduce el metabolismo de lamotrigina e incrementa la semivida media de lamotrigina casi dos veces. Esta interacción puede dar lugar a un incremento de la toxicidad de lamotrigina, en particular erupciones cutáneas graves. Por lo tanto, se recomienda control clínico y ajustar la dosis (reducir la dosis de lamotrigina) cuando proceda.\nZidovudina\nValproato puede incrementar la concentración plasmática de zidovudina, dando lugar a un aumento de la toxicidad de zidovudina.\nFelbamato\nEl ácido valproico puede disminuir hasta un 16% el aclaramiento medio de felbamato.\nOlanzapina\nÁcido valproico puede disminuir las concentraciones plasmáticas de olanzapina.\nRufinamida\nÁcido valproico puede dar lugar a un incremento en los niveles plasmáticos de rufinamida. Este incremento depende de la concentración de ácido valproico. Se debe tener precaución, especialmente en niños, ya que este efecto es mayor en esta población.\nPropofol\nÁcido valproico puede incrementar los niveles en sangre de propofol. Cuando se administra unto con valproato, se debe considerar una reducción de propofol.\nNimodipino\nEn pacientes tratados concomitantemente con valproato de sodio y nimodipino, la exposición a nimodipino puede incrementarse en un 50%. Por lo tanto, la dosis de nimodipino debe reducirse en caso de hipotensión.\nEfecto de otros medicamentos sobre valproato\nAntiepilépticos\nLos antiepilépticos con efecto inductor de enzimas (fenitoína, fenobarbital y carbamazepina) reducen las concentraciones séricas de ácido valproico. En caso de tratamiento de combinación, las dosis se deben ajustar de acuerdo con los niveles plasmáticos y a la respuesta clínica.\nPor otra parte, la combinación de felbamato y valproato disminuye el aclaramiento de ácido valproico de un 22% a 50% y, consecuentemente, incrementa las concentraciones plasmáticas de ácido valproico. Se debe controlar la dosificación de valproato.\nLos niveles de metabolitos de ácido valproico pueden verse incrementados en caso de uso concomitante con fenitoína o fenobarbital. Por lo tanto, los pacientes tratados con estos dos medicamentos deben ser monitorizados cuidadosamente debido a la posible aparición de signos y síntomas de hiperamonemia.\nMefloquina\nMefloquina incrementa el metabolismo de ácido valproico y, adicionalmente, posee efecto convulsivo; por tanto, la administración concomitante puede producir convulsiones epilépticas.\nAgentes de unión fuerte a proteínas\nLa administración concomitante de valproato con agentes de fuerte unión a proteínas (aspirina) puede dar lugar a un incremento de los niveles séricos de ácido valproico libre.\nAnticoagulantes factor dependiente de la vitamina K\nEn caso de uso concomitante de anticoagulantes dependientes de la vitamina K se debe realizar una estrecha monitorización del tiempo de protrombina.\nCimetidina o eritromicina\nLas concentraciones plasmáticas de ácido valproico pueden aumentar (como resultado de la reducción del metabolismo hepático) en caso de uso concomitante con cimetidina o eritromicina.\nCarbapenemes (panipenem, meropenem, imipenem)\nLa administración de ácido valproico junto con antibióticos del grupo de los carbapenemes ha mostrado niveles disminuidos de ácido valproico, resultando en un descenso del 60%-100% en los niveles de ácido valproico en dos días. Debido al rápido comienzo y al grado de disminución, la administración conjunta de agentes carbapenemes a pacientes estabilizados con ácido valproico no es aconsejable y se debe evitar (ver sección 4.4). Si el tratamiento con estos antibióticos no se puede evitar, se debe llevar a cabo un control estrecho de los niveles sanguíneos de valproato sódico.\nRifampicina\nRifampicina puede disminuir los niveles en sangre de ácido valproico dando lugar a una falta de efecto terapéutico. Por lo tanto, puede ser necesario un ajuste en la dosis de valproato cuando se administre junto con rifampicina.\nInhibidores de la proteasa\nLos inhibidores de la proteasa como lopinavir y ritonavir disminuyen los niveles plasmáticos de valproato cuando se administran concomitantemente.\nColestiramina\nColestiramina puede dar lugar a una disminución de los niveles plasmáticos de valproato cuando se administran concomitantemente.\nMetamizol\nMetamizol puede disminuir los niveles séricos de valproato cuando se administran conjuntamente, lo que puede dar lugar a una posible disminución de la eficacia clínica de valproato. Los prescriptores deben monitorizar la respuesta clínica (control de convulsiones o control del estado de ánimo) y considerar, según proceda, la monitorización de los niveles séricos de valproato\nMetotrexato\nAlgunos informes de casos describen una disminución significativa de los niveles séricos de valproato tras la administración de metotrexato, con aparición de convulsiones. Los prescriptores deben monitorizar la respuesta clínica (control de las convulsiones o del estado de ánimo) y considerar la monitorización de los niveles séricos de valproato según proceda.\nProductos que contienen estrógenos, incluidos los anticonceptivos hormonales que contienen estrógenos\nLos estrógenos son inductores de las isoformas de la UDP-glucuronosil transferasa (UGT) implicadas en la glucuronización de valproato y pueden incrementar el aclaramiento de valproato, lo que puede dar lugar a una disminución de la concentración sérica de valproato y a una potencial disminución de la eficacia de valproato (ver sección 4.4). Se debe considerar la monitorización de los niveles de valproato.\nSin embargo, valproato generalmente carece de efecto inductor enzimático; como consecuencia, no reduce la eficacia de agentes estroprogestágenos en mujeres que toman anticonceptivos hormonales.\nOtras interacciones\nLa administración concomitante de valproato y topiramato o acetazolamida se ha asociado con encefalopatía y/o hiperamonemia. En pacientes tratados con estos dos fármacos, deben monitorizarse cuidadosamente los signos y síntomas de encefalopatía hiperamonémica.\nQuetiapina\nLa administración conjunta de valproato y quetiapina puede incrementar el riesgo de neutropenia/leucopenia.\nRiesgo de daño hepático\nSe debe evitar el uso concomitante de salicilatos en niños menores de 3 años debido al riesgo de toxicidad hepática (ver sección 4.4).\nEl uso concomitante de valproato y terapia anticonvulsiva múltiple aumenta el riesgo de daño hepático, especialmente en niños pequeños (ver sección 4.4).\nEl uso concomitante con cannabidiol aumenta la incidencia de elevación de las enzimas transaminasas. En ensayos clínicos en pacientes de todas las edades que recibieron concomitantemente cannabidiol en dosis de 10 a 25 mg/kg y valproato, se han informado aumentos de ALT de más de 3 veces el límite superior normal en el 19% de pacientes. Se debe realizar un control hepático adecuado cuando se utilice valproato de forma concomitante con otros anticonvulsivos con hepatotoxicidad potencial, incluido el cannabidiol, y se deben considerar reducciones de dosis o la suspensión en caso de anomalías significativas de los parámetros hepáticos (ver sección 4.4).\nMedicamentos conjugados con pivalato\nSe debe evitar la administración concomitante de valproato y medicamentos conjugados con pivalato (como cefditoreno pivoxilo, adefovir dipivoxil, pivmecilinam y pivampicilina), debido al mayor riesgo de depleción de carnitina (ver sección 4.4 “Pacientes con riesgo de hipocarnitinemia”). Los pacientes en los que no se pueda evitar la coadministración se deben monitorizar cuidadosamente para detectar signos y síntomas de hipocarnitinemia.\nClozapina\nEl tratamiento concomitante con valproato y clozapina puede aumentar el riesgo de neutropenia y miocarditis inducida por clozapina. Si es necesario el uso concomitante de valproato con clozapina, se requiere una cuidadosa monitorización de ambos tratamientos.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "acido_valproico_500mg",
+    "principio_activo": "Acido valproico",
+    "presentacion_chile": "ACIDO VALPROICO 500 MG CM/CP REC ENT",
+    "forma_farmaceutica": "Comprimido / Cápsula",
+    "masa_valor": 500,
+    "masa_unidad": "mg",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía oral",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/84517/FT_84517.html",
+      "contraindicaciones": "Ácido valproico está contraindicado en las siguientes situaciones:\n• Hipersensibilidad al principio activo o a alguno de los excipientes incluidos en la sección 6.1.\n• Hepatitis aguda o crónica.\n• Antecedentes personales o familiares de hepatitis grave, especialmente la relacionada con fármacos.\n• Porfiria hepática.\n• Pacientes con trastornos del ciclo de la urea (ver sección 4.4).\n• Síndrome hepático o pancreático.\n• Valproato está contraindicado en las siguientes situaciones en pacientes con trastornos mitocondriales conocidos causados por mutaciones en el gen nuclear que codifica la enzima mitocondrial polimerasa γ (POLG), p. ej., el síndrome de Alpers-Huttenlocher, y en niños menores de 2 años en los que se sospecha que padecen un trastorno relacionado con la POLG (ver sección 4.4).\n- En pacientes con deficiencia sistémica primaria de carnitina sin corregir (ver sección 4.4 “Pacientes con riesgo de hipocarnitinemia”).\nTratamiento de la epilepsia\n• En el embarazo, a menos que no exista otro tratamiento alternativo adecuado (ver las secciones 4.4 y 4.6).\n• En mujeres en edad fértil, a menos que se cumplan las condiciones del Plan de Prevención de Embarazos (ver las secciones 4.4 y 4.6).\nTratamiento del trastorno bipolar\n• En el embarazo (ver las secciones 4.4 y 4.6).\n• En mujeres en edad fértil, a menos que se cumplan las condiciones del Plan de Prevención de Embarazos (ver las secciones 4.4 y 4.6).",
+      "interacciones": "Efecto de valproato sobre otros medicamentos\nAntipsicóticos, inhibidores de la MAO, antidepresivos y benzodiazepinas\nValproato sódico puede potenciar el efecto de otros psicotrópicos, como antipsicóticos, inhibidores de la MAO, antidepresivos y benzodiazepinas; se recomienda control clínico y un posible ajuste de la dosis.\nLitio\nValproato sódico no tiene efecto sobre los niveles séricos de litio.\nFenobarbital\nValproato sódico incrementa las concentraciones plasmáticas de fenobarbital (debido a la inhibición del catabolismo hepático), con posible aparición de sedación, sobre todo en niños. Por lo tanto, es necesario un control clínico durante los 15 primeros días del tratamiento combinado, con una reducción inmediata de la dosis de fenobarbital ante los primeros signos de sedación, y determinación de las concentraciones plasmáticas de fenobarbital, cuando proceda.\nPrimidona\nValproato sódico aumenta las concentraciones plasmáticas de primidona con intensificación de sus efectos adversos (como sedación). Estos síntomas desaparecen en el tratamiento a largo plazo. Se debe realizar un control clínico, ajustando la dosis de primidona cuando sea necesario, sobre todo al comienzo del tratamiento combinado.\nFenitoína\nValproato sódico reduce la concentración plasmática total de fenitoína. Incrementa la forma libre de fenitoína, dando lugar a posibles síntomas de sobredosis (ácido valproico desplaza a fenitoína de sus lugares de unión a las proteínas plasmáticas y reduce su catabolismo hepático). Po lo tanto, se recomienda el control clínico. Cuando se determinen las concentraciones plasmáticas de fenitoína se debe evaluar la forma libre.\nCarbamazepina\nSe ha notificado toxicidad clínica con la administración conjunta de valproato y carbamazepina, ya que valproato puede potenciar los efectos tóxicos de la carbamazepina. Se recomienda control clínico, sobre todo al comienzo del tratamiento combinado, con ajuste de dosis cuando proceda.\nLamotrigina\nValproato sódico reduce el metabolismo de lamotrigina e incrementa la semivida media de lamotrigina casi dos veces. Esta interacción puede dar lugar a un incremento de la toxicidad de lamotrigina, en particular erupciones cutáneas graves. Por lo tanto, se recomienda control clínico y ajustar la dosis (reducir la dosis de lamotrigina) cuando proceda.\nZidovudina\nValproato puede incrementar la concentración plasmática de zidovudina, dando lugar a un aumento de la toxicidad de zidovudina.\nFelbamato\nEl ácido valproico puede disminuir hasta un 16% el aclaramiento medio de felbamato.\nOlanzapina\nÁcido valproico puede disminuir las concentraciones plasmáticas de olanzapina.\nRufinamida\nÁcido valproico puede dar lugar a un incremento en los niveles plasmáticos de rufinamida. Este incremento depende de la concentración de ácido valproico. Se debe tener precaución, especialmente en niños, ya que este efecto es mayor en esta población.\nPropofol\nÁcido valproico puede incrementar los niveles en sangre de propofol. Cuando se administra unto con valproato, se debe considerar una reducción de propofol.\nNimodipino\nEn pacientes tratados concomitantemente con valproato de sodio y nimodipino, la exposición a nimodipino puede incrementarse en un 50%. Por lo tanto, la dosis de nimodipino debe reducirse en caso de hipotensión.\nEfecto de otros medicamentos sobre valproato\nAntiepilépticos\nLos antiepilépticos con efecto inductor de enzimas (fenitoína, fenobarbital y carbamazepina) reducen las concentraciones séricas de ácido valproico. En caso de tratamiento de combinación, las dosis se deben ajustar de acuerdo con los niveles plasmáticos y a la respuesta clínica.\nPor otra parte, la combinación de felbamato y valproato disminuye el aclaramiento de ácido valproico de un 22% a 50% y, consecuentemente, incrementa las concentraciones plasmáticas de ácido valproico. Se debe controlar la dosificación de valproato.\nLos niveles de metabolitos de ácido valproico pueden verse incrementados en caso de uso concomitante con fenitoína o fenobarbital. Por lo tanto, los pacientes tratados con estos dos medicamentos deben ser monitorizados cuidadosamente debido a la posible aparición de signos y síntomas de hiperamonemia.\nMefloquina\nMefloquina incrementa el metabolismo de ácido valproico y, adicionalmente, posee efecto convulsivo; por tanto, la administración concomitante puede producir convulsiones epilépticas.\nAgentes de unión fuerte a proteínas\nLa administración concomitante de valproato con agentes de fuerte unión a proteínas (aspirina) puede dar lugar a un incremento de los niveles séricos de ácido valproico libre.\nAnticoagulantes factor dependiente de la vitamina K\nEn caso de uso concomitante de anticoagulantes dependientes de la vitamina K se debe realizar una estrecha monitorización del tiempo de protrombina.\nCimetidina o eritromicina\nLas concentraciones plasmáticas de ácido valproico pueden aumentar (como resultado de la reducción del metabolismo hepático) en caso de uso concomitante con cimetidina o eritromicina.\nCarbapenemes (panipenem, meropenem, imipenem)\nLa administración de ácido valproico junto con antibióticos del grupo de los carbapenemes ha mostrado niveles disminuidos de ácido valproico, resultando en un descenso del 60%-100% en los niveles de ácido valproico en dos días. Debido al rápido comienzo y al grado de disminución, la administración conjunta de agentes carbapenemes a pacientes estabilizados con ácido valproico no es aconsejable y se debe evitar (ver sección 4.4). Si el tratamiento con estos antibióticos no se puede evitar, se debe llevar a cabo un control estrecho de los niveles sanguíneos de valproato sódico.\nRifampicina\nRifampicina puede disminuir los niveles en sangre de ácido valproico dando lugar a una falta de efecto terapéutico. Por lo tanto, puede ser necesario un ajuste en la dosis de valproato cuando se administre junto con rifampicina.\nInhibidores de la proteasa\nLos inhibidores de la proteasa como lopinavir y ritonavir disminuyen los niveles plasmáticos de valproato cuando se administran concomitantemente.\nColestiramina\nColestiramina puede dar lugar a una disminución de los niveles plasmáticos de valproato cuando se administran concomitantemente.\nMetamizol\nMetamizol puede disminuir los niveles séricos de valproato cuando se administran conjuntamente, lo que puede dar lugar a una posible disminución de la eficacia clínica de valproato. Los prescriptores deben monitorizar la respuesta clínica (control de convulsiones o control del estado de ánimo) y considerar, según proceda, la monitorización de los niveles séricos de valproato\nMetotrexato\nAlgunos informes de casos describen una disminución significativa de los niveles séricos de valproato tras la administración de metotrexato, con aparición de convulsiones. Los prescriptores deben monitorizar la respuesta clínica (control de las convulsiones o del estado de ánimo) y considerar la monitorización de los niveles séricos de valproato según proceda.\nProductos que contienen estrógenos, incluidos los anticonceptivos hormonales que contienen estrógenos\nLos estrógenos son inductores de las isoformas de la UDP-glucuronosil transferasa (UGT) implicadas en la glucuronización de valproato y pueden incrementar el aclaramiento de valproato, lo que puede dar lugar a una disminución de la concentración sérica de valproato y a una potencial disminución de la eficacia de valproato (ver sección 4.4). Se debe considerar la monitorización de los niveles de valproato.\nSin embargo, valproato generalmente carece de efecto inductor enzimático; como consecuencia, no reduce la eficacia de agentes estroprogestágenos en mujeres que toman anticonceptivos hormonales.\nOtras interacciones\nLa administración concomitante de valproato y topiramato o acetazolamida se ha asociado con encefalopatía y/o hiperamonemia. En pacientes tratados con estos dos fármacos, deben monitorizarse cuidadosamente los signos y síntomas de encefalopatía hiperamonémica.\nQuetiapina\nLa administración conjunta de valproato y quetiapina puede incrementar el riesgo de neutropenia/leucopenia.\nRiesgo de daño hepático\nSe debe evitar el uso concomitante de salicilatos en niños menores de 3 años debido al riesgo de toxicidad hepática (ver sección 4.4).\nEl uso concomitante de valproato y terapia anticonvulsiva múltiple aumenta el riesgo de daño hepático, especialmente en niños pequeños (ver sección 4.4).\nEl uso concomitante con cannabidiol aumenta la incidencia de elevación de las enzimas transaminasas. En ensayos clínicos en pacientes de todas las edades que recibieron concomitantemente cannabidiol en dosis de 10 a 25 mg/kg y valproato, se han informado aumentos de ALT de más de 3 veces el límite superior normal en el 19% de pacientes. Se debe realizar un control hepático adecuado cuando se utilice valproato de forma concomitante con otros anticonvulsivos con hepatotoxicidad potencial, incluido el cannabidiol, y se deben considerar reducciones de dosis o la suspensión en caso de anomalías significativas de los parámetros hepáticos (ver sección 4.4).\nMedicamentos conjugados con pivalato\nSe debe evitar la administración concomitante de valproato y medicamentos conjugados con pivalato (como cefditoreno pivoxilo, adefovir dipivoxil, pivmecilinam y pivampicilina), debido al mayor riesgo de depleción de carnitina (ver sección 4.4 “Pacientes con riesgo de hipocarnitinemia”). Los pacientes en los que no se pueda evitar la coadministración se deben monitorizar cuidadosamente para detectar signos y síntomas de hipocarnitinemia.\nClozapina\nEl tratamiento concomitante con valproato y clozapina puede aumentar el riesgo de neutropenia y miocarditis inducida por clozapina. Si es necesario el uso concomitante de valproato con clozapina, se requiere una cuidadosa monitorización de ambos tratamientos.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "acido_valproico_250mg_comprimido_capsula",
+    "principio_activo": "Acido valproico",
+    "presentacion_chile": "ACIDO VALPROICO 250 MG CM/CP LIB PROLON",
+    "forma_farmaceutica": "Comprimido / Cápsula",
+    "masa_valor": 250,
+    "masa_unidad": "mg",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía oral",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/84517/FT_84517.html",
+      "contraindicaciones": "Ácido valproico está contraindicado en las siguientes situaciones:\n• Hipersensibilidad al principio activo o a alguno de los excipientes incluidos en la sección 6.1.\n• Hepatitis aguda o crónica.\n• Antecedentes personales o familiares de hepatitis grave, especialmente la relacionada con fármacos.\n• Porfiria hepática.\n• Pacientes con trastornos del ciclo de la urea (ver sección 4.4).\n• Síndrome hepático o pancreático.\n• Valproato está contraindicado en las siguientes situaciones en pacientes con trastornos mitocondriales conocidos causados por mutaciones en el gen nuclear que codifica la enzima mitocondrial polimerasa γ (POLG), p. ej., el síndrome de Alpers-Huttenlocher, y en niños menores de 2 años en los que se sospecha que padecen un trastorno relacionado con la POLG (ver sección 4.4).\n- En pacientes con deficiencia sistémica primaria de carnitina sin corregir (ver sección 4.4 “Pacientes con riesgo de hipocarnitinemia”).\nTratamiento de la epilepsia\n• En el embarazo, a menos que no exista otro tratamiento alternativo adecuado (ver las secciones 4.4 y 4.6).\n• En mujeres en edad fértil, a menos que se cumplan las condiciones del Plan de Prevención de Embarazos (ver las secciones 4.4 y 4.6).\nTratamiento del trastorno bipolar\n• En el embarazo (ver las secciones 4.4 y 4.6).\n• En mujeres en edad fértil, a menos que se cumplan las condiciones del Plan de Prevención de Embarazos (ver las secciones 4.4 y 4.6).",
+      "interacciones": "Efecto de valproato sobre otros medicamentos\nAntipsicóticos, inhibidores de la MAO, antidepresivos y benzodiazepinas\nValproato sódico puede potenciar el efecto de otros psicotrópicos, como antipsicóticos, inhibidores de la MAO, antidepresivos y benzodiazepinas; se recomienda control clínico y un posible ajuste de la dosis.\nLitio\nValproato sódico no tiene efecto sobre los niveles séricos de litio.\nFenobarbital\nValproato sódico incrementa las concentraciones plasmáticas de fenobarbital (debido a la inhibición del catabolismo hepático), con posible aparición de sedación, sobre todo en niños. Por lo tanto, es necesario un control clínico durante los 15 primeros días del tratamiento combinado, con una reducción inmediata de la dosis de fenobarbital ante los primeros signos de sedación, y determinación de las concentraciones plasmáticas de fenobarbital, cuando proceda.\nPrimidona\nValproato sódico aumenta las concentraciones plasmáticas de primidona con intensificación de sus efectos adversos (como sedación). Estos síntomas desaparecen en el tratamiento a largo plazo. Se debe realizar un control clínico, ajustando la dosis de primidona cuando sea necesario, sobre todo al comienzo del tratamiento combinado.\nFenitoína\nValproato sódico reduce la concentración plasmática total de fenitoína. Incrementa la forma libre de fenitoína, dando lugar a posibles síntomas de sobredosis (ácido valproico desplaza a fenitoína de sus lugares de unión a las proteínas plasmáticas y reduce su catabolismo hepático). Po lo tanto, se recomienda el control clínico. Cuando se determinen las concentraciones plasmáticas de fenitoína se debe evaluar la forma libre.\nCarbamazepina\nSe ha notificado toxicidad clínica con la administración conjunta de valproato y carbamazepina, ya que valproato puede potenciar los efectos tóxicos de la carbamazepina. Se recomienda control clínico, sobre todo al comienzo del tratamiento combinado, con ajuste de dosis cuando proceda.\nLamotrigina\nValproato sódico reduce el metabolismo de lamotrigina e incrementa la semivida media de lamotrigina casi dos veces. Esta interacción puede dar lugar a un incremento de la toxicidad de lamotrigina, en particular erupciones cutáneas graves. Por lo tanto, se recomienda control clínico y ajustar la dosis (reducir la dosis de lamotrigina) cuando proceda.\nZidovudina\nValproato puede incrementar la concentración plasmática de zidovudina, dando lugar a un aumento de la toxicidad de zidovudina.\nFelbamato\nEl ácido valproico puede disminuir hasta un 16% el aclaramiento medio de felbamato.\nOlanzapina\nÁcido valproico puede disminuir las concentraciones plasmáticas de olanzapina.\nRufinamida\nÁcido valproico puede dar lugar a un incremento en los niveles plasmáticos de rufinamida. Este incremento depende de la concentración de ácido valproico. Se debe tener precaución, especialmente en niños, ya que este efecto es mayor en esta población.\nPropofol\nÁcido valproico puede incrementar los niveles en sangre de propofol. Cuando se administra unto con valproato, se debe considerar una reducción de propofol.\nNimodipino\nEn pacientes tratados concomitantemente con valproato de sodio y nimodipino, la exposición a nimodipino puede incrementarse en un 50%. Por lo tanto, la dosis de nimodipino debe reducirse en caso de hipotensión.\nEfecto de otros medicamentos sobre valproato\nAntiepilépticos\nLos antiepilépticos con efecto inductor de enzimas (fenitoína, fenobarbital y carbamazepina) reducen las concentraciones séricas de ácido valproico. En caso de tratamiento de combinación, las dosis se deben ajustar de acuerdo con los niveles plasmáticos y a la respuesta clínica.\nPor otra parte, la combinación de felbamato y valproato disminuye el aclaramiento de ácido valproico de un 22% a 50% y, consecuentemente, incrementa las concentraciones plasmáticas de ácido valproico. Se debe controlar la dosificación de valproato.\nLos niveles de metabolitos de ácido valproico pueden verse incrementados en caso de uso concomitante con fenitoína o fenobarbital. Por lo tanto, los pacientes tratados con estos dos medicamentos deben ser monitorizados cuidadosamente debido a la posible aparición de signos y síntomas de hiperamonemia.\nMefloquina\nMefloquina incrementa el metabolismo de ácido valproico y, adicionalmente, posee efecto convulsivo; por tanto, la administración concomitante puede producir convulsiones epilépticas.\nAgentes de unión fuerte a proteínas\nLa administración concomitante de valproato con agentes de fuerte unión a proteínas (aspirina) puede dar lugar a un incremento de los niveles séricos de ácido valproico libre.\nAnticoagulantes factor dependiente de la vitamina K\nEn caso de uso concomitante de anticoagulantes dependientes de la vitamina K se debe realizar una estrecha monitorización del tiempo de protrombina.\nCimetidina o eritromicina\nLas concentraciones plasmáticas de ácido valproico pueden aumentar (como resultado de la reducción del metabolismo hepático) en caso de uso concomitante con cimetidina o eritromicina.\nCarbapenemes (panipenem, meropenem, imipenem)\nLa administración de ácido valproico junto con antibióticos del grupo de los carbapenemes ha mostrado niveles disminuidos de ácido valproico, resultando en un descenso del 60%-100% en los niveles de ácido valproico en dos días. Debido al rápido comienzo y al grado de disminución, la administración conjunta de agentes carbapenemes a pacientes estabilizados con ácido valproico no es aconsejable y se debe evitar (ver sección 4.4). Si el tratamiento con estos antibióticos no se puede evitar, se debe llevar a cabo un control estrecho de los niveles sanguíneos de valproato sódico.\nRifampicina\nRifampicina puede disminuir los niveles en sangre de ácido valproico dando lugar a una falta de efecto terapéutico. Por lo tanto, puede ser necesario un ajuste en la dosis de valproato cuando se administre junto con rifampicina.\nInhibidores de la proteasa\nLos inhibidores de la proteasa como lopinavir y ritonavir disminuyen los niveles plasmáticos de valproato cuando se administran concomitantemente.\nColestiramina\nColestiramina puede dar lugar a una disminución de los niveles plasmáticos de valproato cuando se administran concomitantemente.\nMetamizol\nMetamizol puede disminuir los niveles séricos de valproato cuando se administran conjuntamente, lo que puede dar lugar a una posible disminución de la eficacia clínica de valproato. Los prescriptores deben monitorizar la respuesta clínica (control de convulsiones o control del estado de ánimo) y considerar, según proceda, la monitorización de los niveles séricos de valproato\nMetotrexato\nAlgunos informes de casos describen una disminución significativa de los niveles séricos de valproato tras la administración de metotrexato, con aparición de convulsiones. Los prescriptores deben monitorizar la respuesta clínica (control de las convulsiones o del estado de ánimo) y considerar la monitorización de los niveles séricos de valproato según proceda.\nProductos que contienen estrógenos, incluidos los anticonceptivos hormonales que contienen estrógenos\nLos estrógenos son inductores de las isoformas de la UDP-glucuronosil transferasa (UGT) implicadas en la glucuronización de valproato y pueden incrementar el aclaramiento de valproato, lo que puede dar lugar a una disminución de la concentración sérica de valproato y a una potencial disminución de la eficacia de valproato (ver sección 4.4). Se debe considerar la monitorización de los niveles de valproato.\nSin embargo, valproato generalmente carece de efecto inductor enzimático; como consecuencia, no reduce la eficacia de agentes estroprogestágenos en mujeres que toman anticonceptivos hormonales.\nOtras interacciones\nLa administración concomitante de valproato y topiramato o acetazolamida se ha asociado con encefalopatía y/o hiperamonemia. En pacientes tratados con estos dos fármacos, deben monitorizarse cuidadosamente los signos y síntomas de encefalopatía hiperamonémica.\nQuetiapina\nLa administración conjunta de valproato y quetiapina puede incrementar el riesgo de neutropenia/leucopenia.\nRiesgo de daño hepático\nSe debe evitar el uso concomitante de salicilatos en niños menores de 3 años debido al riesgo de toxicidad hepática (ver sección 4.4).\nEl uso concomitante de valproato y terapia anticonvulsiva múltiple aumenta el riesgo de daño hepático, especialmente en niños pequeños (ver sección 4.4).\nEl uso concomitante con cannabidiol aumenta la incidencia de elevación de las enzimas transaminasas. En ensayos clínicos en pacientes de todas las edades que recibieron concomitantemente cannabidiol en dosis de 10 a 25 mg/kg y valproato, se han informado aumentos de ALT de más de 3 veces el límite superior normal en el 19% de pacientes. Se debe realizar un control hepático adecuado cuando se utilice valproato de forma concomitante con otros anticonvulsivos con hepatotoxicidad potencial, incluido el cannabidiol, y se deben considerar reducciones de dosis o la suspensión en caso de anomalías significativas de los parámetros hepáticos (ver sección 4.4).\nMedicamentos conjugados con pivalato\nSe debe evitar la administración concomitante de valproato y medicamentos conjugados con pivalato (como cefditoreno pivoxilo, adefovir dipivoxil, pivmecilinam y pivampicilina), debido al mayor riesgo de depleción de carnitina (ver sección 4.4 “Pacientes con riesgo de hipocarnitinemia”). Los pacientes en los que no se pueda evitar la coadministración se deben monitorizar cuidadosamente para detectar signos y síntomas de hipocarnitinemia.\nClozapina\nEl tratamiento concomitante con valproato y clozapina puede aumentar el riesgo de neutropenia y miocarditis inducida por clozapina. Si es necesario el uso concomitante de valproato con clozapina, se requiere una cuidadosa monitorización de ambos tratamientos.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "acido_valproico_500mg_comprimido_capsula",
+    "principio_activo": "Acido valproico",
+    "presentacion_chile": "ACIDO VALPROICO 500 MG CM/CP LIB PROLON",
+    "forma_farmaceutica": "Comprimido / Cápsula",
+    "masa_valor": 500,
+    "masa_unidad": "mg",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía oral",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/84517/FT_84517.html",
+      "contraindicaciones": "Ácido valproico está contraindicado en las siguientes situaciones:\n• Hipersensibilidad al principio activo o a alguno de los excipientes incluidos en la sección 6.1.\n• Hepatitis aguda o crónica.\n• Antecedentes personales o familiares de hepatitis grave, especialmente la relacionada con fármacos.\n• Porfiria hepática.\n• Pacientes con trastornos del ciclo de la urea (ver sección 4.4).\n• Síndrome hepático o pancreático.\n• Valproato está contraindicado en las siguientes situaciones en pacientes con trastornos mitocondriales conocidos causados por mutaciones en el gen nuclear que codifica la enzima mitocondrial polimerasa γ (POLG), p. ej., el síndrome de Alpers-Huttenlocher, y en niños menores de 2 años en los que se sospecha que padecen un trastorno relacionado con la POLG (ver sección 4.4).\n- En pacientes con deficiencia sistémica primaria de carnitina sin corregir (ver sección 4.4 “Pacientes con riesgo de hipocarnitinemia”).\nTratamiento de la epilepsia\n• En el embarazo, a menos que no exista otro tratamiento alternativo adecuado (ver las secciones 4.4 y 4.6).\n• En mujeres en edad fértil, a menos que se cumplan las condiciones del Plan de Prevención de Embarazos (ver las secciones 4.4 y 4.6).\nTratamiento del trastorno bipolar\n• En el embarazo (ver las secciones 4.4 y 4.6).\n• En mujeres en edad fértil, a menos que se cumplan las condiciones del Plan de Prevención de Embarazos (ver las secciones 4.4 y 4.6).",
+      "interacciones": "Efecto de valproato sobre otros medicamentos\nAntipsicóticos, inhibidores de la MAO, antidepresivos y benzodiazepinas\nValproato sódico puede potenciar el efecto de otros psicotrópicos, como antipsicóticos, inhibidores de la MAO, antidepresivos y benzodiazepinas; se recomienda control clínico y un posible ajuste de la dosis.\nLitio\nValproato sódico no tiene efecto sobre los niveles séricos de litio.\nFenobarbital\nValproato sódico incrementa las concentraciones plasmáticas de fenobarbital (debido a la inhibición del catabolismo hepático), con posible aparición de sedación, sobre todo en niños. Por lo tanto, es necesario un control clínico durante los 15 primeros días del tratamiento combinado, con una reducción inmediata de la dosis de fenobarbital ante los primeros signos de sedación, y determinación de las concentraciones plasmáticas de fenobarbital, cuando proceda.\nPrimidona\nValproato sódico aumenta las concentraciones plasmáticas de primidona con intensificación de sus efectos adversos (como sedación). Estos síntomas desaparecen en el tratamiento a largo plazo. Se debe realizar un control clínico, ajustando la dosis de primidona cuando sea necesario, sobre todo al comienzo del tratamiento combinado.\nFenitoína\nValproato sódico reduce la concentración plasmática total de fenitoína. Incrementa la forma libre de fenitoína, dando lugar a posibles síntomas de sobredosis (ácido valproico desplaza a fenitoína de sus lugares de unión a las proteínas plasmáticas y reduce su catabolismo hepático). Po lo tanto, se recomienda el control clínico. Cuando se determinen las concentraciones plasmáticas de fenitoína se debe evaluar la forma libre.\nCarbamazepina\nSe ha notificado toxicidad clínica con la administración conjunta de valproato y carbamazepina, ya que valproato puede potenciar los efectos tóxicos de la carbamazepina. Se recomienda control clínico, sobre todo al comienzo del tratamiento combinado, con ajuste de dosis cuando proceda.\nLamotrigina\nValproato sódico reduce el metabolismo de lamotrigina e incrementa la semivida media de lamotrigina casi dos veces. Esta interacción puede dar lugar a un incremento de la toxicidad de lamotrigina, en particular erupciones cutáneas graves. Por lo tanto, se recomienda control clínico y ajustar la dosis (reducir la dosis de lamotrigina) cuando proceda.\nZidovudina\nValproato puede incrementar la concentración plasmática de zidovudina, dando lugar a un aumento de la toxicidad de zidovudina.\nFelbamato\nEl ácido valproico puede disminuir hasta un 16% el aclaramiento medio de felbamato.\nOlanzapina\nÁcido valproico puede disminuir las concentraciones plasmáticas de olanzapina.\nRufinamida\nÁcido valproico puede dar lugar a un incremento en los niveles plasmáticos de rufinamida. Este incremento depende de la concentración de ácido valproico. Se debe tener precaución, especialmente en niños, ya que este efecto es mayor en esta población.\nPropofol\nÁcido valproico puede incrementar los niveles en sangre de propofol. Cuando se administra unto con valproato, se debe considerar una reducción de propofol.\nNimodipino\nEn pacientes tratados concomitantemente con valproato de sodio y nimodipino, la exposición a nimodipino puede incrementarse en un 50%. Por lo tanto, la dosis de nimodipino debe reducirse en caso de hipotensión.\nEfecto de otros medicamentos sobre valproato\nAntiepilépticos\nLos antiepilépticos con efecto inductor de enzimas (fenitoína, fenobarbital y carbamazepina) reducen las concentraciones séricas de ácido valproico. En caso de tratamiento de combinación, las dosis se deben ajustar de acuerdo con los niveles plasmáticos y a la respuesta clínica.\nPor otra parte, la combinación de felbamato y valproato disminuye el aclaramiento de ácido valproico de un 22% a 50% y, consecuentemente, incrementa las concentraciones plasmáticas de ácido valproico. Se debe controlar la dosificación de valproato.\nLos niveles de metabolitos de ácido valproico pueden verse incrementados en caso de uso concomitante con fenitoína o fenobarbital. Por lo tanto, los pacientes tratados con estos dos medicamentos deben ser monitorizados cuidadosamente debido a la posible aparición de signos y síntomas de hiperamonemia.\nMefloquina\nMefloquina incrementa el metabolismo de ácido valproico y, adicionalmente, posee efecto convulsivo; por tanto, la administración concomitante puede producir convulsiones epilépticas.\nAgentes de unión fuerte a proteínas\nLa administración concomitante de valproato con agentes de fuerte unión a proteínas (aspirina) puede dar lugar a un incremento de los niveles séricos de ácido valproico libre.\nAnticoagulantes factor dependiente de la vitamina K\nEn caso de uso concomitante de anticoagulantes dependientes de la vitamina K se debe realizar una estrecha monitorización del tiempo de protrombina.\nCimetidina o eritromicina\nLas concentraciones plasmáticas de ácido valproico pueden aumentar (como resultado de la reducción del metabolismo hepático) en caso de uso concomitante con cimetidina o eritromicina.\nCarbapenemes (panipenem, meropenem, imipenem)\nLa administración de ácido valproico junto con antibióticos del grupo de los carbapenemes ha mostrado niveles disminuidos de ácido valproico, resultando en un descenso del 60%-100% en los niveles de ácido valproico en dos días. Debido al rápido comienzo y al grado de disminución, la administración conjunta de agentes carbapenemes a pacientes estabilizados con ácido valproico no es aconsejable y se debe evitar (ver sección 4.4). Si el tratamiento con estos antibióticos no se puede evitar, se debe llevar a cabo un control estrecho de los niveles sanguíneos de valproato sódico.\nRifampicina\nRifampicina puede disminuir los niveles en sangre de ácido valproico dando lugar a una falta de efecto terapéutico. Por lo tanto, puede ser necesario un ajuste en la dosis de valproato cuando se administre junto con rifampicina.\nInhibidores de la proteasa\nLos inhibidores de la proteasa como lopinavir y ritonavir disminuyen los niveles plasmáticos de valproato cuando se administran concomitantemente.\nColestiramina\nColestiramina puede dar lugar a una disminución de los niveles plasmáticos de valproato cuando se administran concomitantemente.\nMetamizol\nMetamizol puede disminuir los niveles séricos de valproato cuando se administran conjuntamente, lo que puede dar lugar a una posible disminución de la eficacia clínica de valproato. Los prescriptores deben monitorizar la respuesta clínica (control de convulsiones o control del estado de ánimo) y considerar, según proceda, la monitorización de los niveles séricos de valproato\nMetotrexato\nAlgunos informes de casos describen una disminución significativa de los niveles séricos de valproato tras la administración de metotrexato, con aparición de convulsiones. Los prescriptores deben monitorizar la respuesta clínica (control de las convulsiones o del estado de ánimo) y considerar la monitorización de los niveles séricos de valproato según proceda.\nProductos que contienen estrógenos, incluidos los anticonceptivos hormonales que contienen estrógenos\nLos estrógenos son inductores de las isoformas de la UDP-glucuronosil transferasa (UGT) implicadas en la glucuronización de valproato y pueden incrementar el aclaramiento de valproato, lo que puede dar lugar a una disminución de la concentración sérica de valproato y a una potencial disminución de la eficacia de valproato (ver sección 4.4). Se debe considerar la monitorización de los niveles de valproato.\nSin embargo, valproato generalmente carece de efecto inductor enzimático; como consecuencia, no reduce la eficacia de agentes estroprogestágenos en mujeres que toman anticonceptivos hormonales.\nOtras interacciones\nLa administración concomitante de valproato y topiramato o acetazolamida se ha asociado con encefalopatía y/o hiperamonemia. En pacientes tratados con estos dos fármacos, deben monitorizarse cuidadosamente los signos y síntomas de encefalopatía hiperamonémica.\nQuetiapina\nLa administración conjunta de valproato y quetiapina puede incrementar el riesgo de neutropenia/leucopenia.\nRiesgo de daño hepático\nSe debe evitar el uso concomitante de salicilatos en niños menores de 3 años debido al riesgo de toxicidad hepática (ver sección 4.4).\nEl uso concomitante de valproato y terapia anticonvulsiva múltiple aumenta el riesgo de daño hepático, especialmente en niños pequeños (ver sección 4.4).\nEl uso concomitante con cannabidiol aumenta la incidencia de elevación de las enzimas transaminasas. En ensayos clínicos en pacientes de todas las edades que recibieron concomitantemente cannabidiol en dosis de 10 a 25 mg/kg y valproato, se han informado aumentos de ALT de más de 3 veces el límite superior normal en el 19% de pacientes. Se debe realizar un control hepático adecuado cuando se utilice valproato de forma concomitante con otros anticonvulsivos con hepatotoxicidad potencial, incluido el cannabidiol, y se deben considerar reducciones de dosis o la suspensión en caso de anomalías significativas de los parámetros hepáticos (ver sección 4.4).\nMedicamentos conjugados con pivalato\nSe debe evitar la administración concomitante de valproato y medicamentos conjugados con pivalato (como cefditoreno pivoxilo, adefovir dipivoxil, pivmecilinam y pivampicilina), debido al mayor riesgo de depleción de carnitina (ver sección 4.4 “Pacientes con riesgo de hipocarnitinemia”). Los pacientes en los que no se pueda evitar la coadministración se deben monitorizar cuidadosamente para detectar signos y síntomas de hipocarnitinemia.\nClozapina\nEl tratamiento concomitante con valproato y clozapina puede aumentar el riesgo de neutropenia y miocarditis inducida por clozapina. Si es necesario el uso concomitante de valproato con clozapina, se requiere una cuidadosa monitorización de ambos tratamientos.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "ant_monocl",
+    "principio_activo": "Ant.monocl",
+    "presentacion_chile": "ANT.MONOCL P/VRS RN Y LACT PRIM TEMP JRP",
+    "forma_farmaceutica": "Jeringa Prellenada",
+    "masa_valor": null,
+    "masa_unidad": null,
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "ant_monocl_jeringa_prellenada",
+    "principio_activo": "Ant.monocl",
+    "presentacion_chile": "ANT.MONOCL P/VRS LACT SEGUND TEMP JRP",
+    "forma_farmaceutica": "Jeringa Prellenada",
+    "masa_valor": null,
+    "masa_unidad": null,
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": null,
+      "url_ficha_tecnica": null,
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": "eculizumab_300mg_frasco_ampolla",
+    "principio_activo": "Eculizumab",
+    "presentacion_chile": "MCT ECULIZUMAB 300MG FAM 30ML (SOLIRIS)",
+    "forma_farmaceutica": "Frasco Ampolla",
+    "masa_valor": 300,
+    "masa_unidad": "mg",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía intravenosa",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1231727001/FT_1231727001.html",
+      "contraindicaciones": "Hipersensibilidad a eculizumab o a alguno de los excipientes incluidos en la sección 6.1.\nBEKEMV está contraindicado en sujetos con intolerancia hereditaria a la fructosa (IHF). Antes de iniciar el tratamiento, debe excluirse la IHF basándose en razones clínicas en función de la edad (ver sección 4.4).\nBEKEMV está contraindicado en bebés y niños menores de 2 años de edad, ya que podrían no estar diagnosticados de intolerancia hereditaria a la fructosa (IHF) (ver sección 4.4).\nEl tratamiento con BEKEMV no debe ser iniciado en pacientes (ver sección 4.4):\n- con infección por Neisseria meningitidis no resuelta\n- que en la actualidad no estén vacunados contra Neisseria meningitidis a menos que hayan recibido tratamiento antibiótico adecuado de manera profiláctica hasta 2 semanas después de la vacunación.",
+      "interacciones": "No se han realizado estudios de interacciones. Dado el posible efecto inhibidor de eculizumab sobre la citotoxicidad dependiente de complemento de rituximab, eculizumab puede reducir los efectos farmacodinámicos esperados de rituximab.\nSe ha demostrado que el recambio plasmático (RP), la plasmaféresis (PF) y la perfusión de plasma fresco (PPF) congelado reducen los niveles séricos de eculizumab. En estos casos, se requiere una dosis adicional de eculizumab. Ver la sección 4.2 para obtener información orientativa en caso de tratamiento concomitante con RP, PF o PPF.\nEl uso concomitante de eculizumab con inmunoglobulina intravenosa (IgIV) puede reducir la eficacia de eculizumab. Supervisar estrechamente por si se produce una reducción de la eficacia de eculizumab.\nEl uso concomitante de eculizumab con bloqueadores del receptor Fc neonatal (FcRn) puede disminuir las exposiciones sistémicas y reducir la eficacia de eculizumab. Supervisar estrechamente por si se produce una reducción de la eficacia de eculizumab.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "anfebutamona_150mg",
+    "principio_activo": "Anfebutamona",
+    "presentacion_chile": "ANFEBUTAMONA 150 MG CM REC LIBER PROLONG",
+    "forma_farmaceutica": "Comprimido Recubierto",
+    "masa_valor": 150,
+    "masa_unidad": "mg",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Oral",
+      "url_ficha_tecnica": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-26326%2F26",
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": "ISP (Chile)"
+    }
+  },
+  {
+    "id": "anfebutamona_300mg",
+    "principio_activo": "Anfebutamona",
+    "presentacion_chile": "ANFEBUTAMONA 300 MG CM REC LIBER PROLONG",
+    "forma_farmaceutica": "Comprimido Recubierto",
+    "masa_valor": 300,
+    "masa_unidad": "mg",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Oral",
+      "url_ficha_tecnica": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-26326%2F26",
+      "contraindicaciones": null,
+      "interacciones": null,
+      "fuente": "ISP (Chile)"
+    }
+  },
+  {
+    "id": "trastuzumab_deruxtecan_100mg",
+    "principio_activo": "Trastuzumab deruxtecan",
+    "presentacion_chile": "TRASTUZUMAB DERUXTECAN 100MG LIOF. FAM",
+    "forma_farmaceutica": "Frasco Ampolla",
+    "masa_valor": 100,
+    "masa_unidad": "mg",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía intravenosa",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1201508001/FT_1201508001.html",
+      "contraindicaciones": "Hipersensibilidad al principio activo o a alguno de los excipientes incluidos en la sección 6.1.",
+      "interacciones": "La administración junto con ritonavir, un inhibidor de OATP1B, CYP3A y gp-P, o con itraconazol, un inhibidor potente de CYP3A y gp-P, no produjo un aumento clínicamente significativo (10-20 % aproximadamente) de la exposición a trastuzumab deruxtecán ni al inhibidor de la topoisomerasa I liberado, DXd. No es necesario ajustar la dosis durante la administración de trastuzumab deruxtecán junto con medicamentos que son inhibidores de CYP3A o de los transportadores OATP1B o gp-P (ver sección 5.2).",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "ivacaftor_150mg",
+    "principio_activo": "Ivacaftor",
+    "presentacion_chile": "IVACAFTOR 150 MG CM REC",
+    "forma_farmaceutica": "Comprimido Recubierto",
+    "masa_valor": 150,
+    "masa_unidad": "mg",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía oral",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/112782002/FT_112782002.html",
+      "contraindicaciones": "Hipersensibilidad al principio activo o a alguno de los excipientes incluidos en la sección 6.1.",
+      "interacciones": "Ivacaftor es un sustrato de CYP3A4 y CYP3A5. Es un inhibidor débil de CYP3A y de la glucoproteína P (P-gp) y un posible inhibidor de CYP2C9. Los estudios in vitro demostraron que ivacaftor no es un sustrato de P-gp.\nMedicamentos que afectan a la farmacocinética de ivacaftor\nInductores de CYP3A\nLa administración conjunta de ivacaftor con rifampicina, un inductor potente de CYP3A, disminuyó la exposición a ivacaftor (AUC) en un 89 % y a hidroximetil-ivacaftor (M1), aunque en menor grado que a ivacaftor. No se recomienda la administración conjunta de ivacaftor con inductores potentes de CYP3A, tales como rifampicina, rifabutina, fenobarbital, carbamazepina, fenitoína y hierba de san Juan (Hypericum perforatum) (ver sección 4.4).\nNo se recomienda un ajuste de la dosis cuando se utilice ivacaftor junto con inductores débiles o moderados de CYP3A.\nInhibidores de CYP3A\nIvacaftor es un sustrato sensible de CYP3A. La administración conjunta con ketoconazol, un inhibidor potente de CYP3A, aumentó la exposición a ivacaftor (determinada como área bajo la curva [AUC]) en 8,5 veces y a su metabolito M1, aunque en menor grado que a ivacaftor. Se recomienda disminuir la dosis de ivacaftor si se coadministra con inhibidores potentes de CYP3A, tales como ketoconazol, itraconazol, posaconazol, voriconazol, telitromicina y claritromicina (ver la Tabla 2 en las secciones 4.2 y 4.4).\nLa administración conjunta con fluconazol, un inhibidor moderado de CYP3A, aumentó la exposición a ivacaftor en 3 veces y a su metabolito M1, aunque en menor grado que a ivacaftor. Se recomienda disminuir la dosis de ivacaftor en los pacientes que tomen de forma concomitante inhibidores moderados de CYP3A, tales como fluconazol, eritromicina y verapamilo (ver la Tabla 2 en las secciones 4.2 y 4.4).\nLa administración conjunta de ivacaftor con zumo de pomelo, que contiene uno o más componentes que inhiben de forma moderada CYP3A, puede aumentar la exposición a ivacaftor. Se deben evitar los alimentos o bebidas que contengan pomelo durante el tratamiento con ivacaftor (, ver sección 4.2).\nCapacidad de ivacaftor para interactuar con transportadores\nLos estudios in vitro demostraron que ivacaftor no es un sustrato de OATP1B1 ni de OATP1B3. Ivacaftor y sus metabolitos son sustratos de BCRP in vitro. Debido a su alta permeabilidad intrínseca y baja probabilidad de excretarse de forma intacta, no se espera que la administración conjunta de inhibidores de BCRP altere la exposición de ivacaftor o de su metabolito M1-IVA, ni tampoco que cualquier posible cambio en la exposición de su metabolito M6-IVA sea clínicamente relevante.\nCiprofloxacino\nLa administración conjunta de ciprofloxacino con ivacaftor no afectó a la exposición a ivacaftor. No es necesario ajustar la dosis cuando ivacaftor se administra conjuntamente con ciprofloxacino.\nMedicamentos a los que afecta ivacaftor\nLa administración de ivacaftor puede aumentar la exposición sistémica de los medicamentos que son sustratos sensibles de CYP2C9, y/o P-gp y/o CYP3A, lo que puede aumentar o prolongar su efecto terapéutico y las reacciones adversas.\nSustratos de CYP2C9\nIvacaftor puede inhibir CYP2C9. Por lo tanto, se recomienda controlar la razón internacional normalizada (INR) durante la administración conjunta de warfarina con ivacaftor . Los otros medicamentos cuya exposición puede verse aumentada incluyen glimepirida y glipizida; estos medicamentos se deben utilizar con precaución.\nDigoxina y otros sustratos de P-gp\nLa administración conjunta con digoxina, un sustrato sensible de la P-gp, aumentó la exposición a digoxina en 1,3 veces, lo que es coherente con la inhibición débil de la P-gp por ivacaftor. La administración de ivacaftor puede aumentar la exposición sistémica a los medicamentos que son sustratos sensibles de P-gp, lo que puede aumentar o prolongar su efecto terapéutico y las reacciones adversas. Se recomienda tener precaución y controlar de forma adecuada cuando se administre junto con digoxina u otros sustratos de P-gp con un índice terapéutico estrecho como ciclosporina, everolimus, sirolimus o tacrolimus\nSustratos de CYP3A\nLa administración conjunta con midazolam (oral), un sustrato de CYP3A sensible, aumentó la exposición a midazolam en 1,5 veces, lo que es coherente con la inhibición débil de CYP3A por ivacaftor. No es necesario ajustar la dosis de los sustratos de CYP3A, como midazolam, alprazolam, diazepam o triazolam, cuando se administran junto con ivacaftor.\nAnticonceptivos hormonales\nSe ha estudiado ivacaftor con un anticonceptivo oral de estrógeno/progesterona y se observó que no afectaba significativamente a la exposición al anticonceptivo oral. Por lo tanto, no es necesario ajustar la dosis de los anticonceptivos orales.\nPoblación pediátrica\nLos estudios de interacciones se han realizado solo en adultos.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "sotatercept_45mg",
+    "principio_activo": "Sotatercept",
+    "presentacion_chile": "SOTATERCEPT 45 MG POLVO P.SOL.INY FAM",
+    "forma_farmaceutica": "Frasco Ampolla",
+    "masa_valor": 45,
+    "masa_unidad": "mg",
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía subcutánea",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1241850001/FT_1241850001.html",
+      "contraindicaciones": "Hipersensibilidad al principio activo o a alguno de los excipientes incluidos en la sección 6.1.\nPacientes con recuentos de plaquetas constantemente < 50 x 109/l antes de iniciar el tratamiento.",
+      "interacciones": "No se han realizado estudios de interacciones.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  },
+  {
+    "id": "vacuna_covid_19_arnm_frasco_ampolla_jeringa_prellenada",
+    "principio_activo": "Vacuna covid-19 arnm",
+    "presentacion_chile": "VACUNA COVID-19 ARNM 6MESES HASTA 12AÑOS",
+    "forma_farmaceutica": "Frasco Ampolla / Jeringa Prellenada",
+    "masa_valor": null,
+    "masa_unidad": null,
+    "volumen_ml": null,
+    "usa_gammas": false,
+    "datos_clinicos": {
+      "via_administracion": "Vía intramuscular",
+      "url_ficha_tecnica": "https://cima.aemps.es/cima/dochtml/ft/1201507001/FT_1201507001.html",
+      "contraindicaciones": "Hipersensibilidad al principio activo o a alguno de los excipientes incluidos en la sección 6.1.",
+      "interacciones": "Spikevax (incluidas las formulaciones variantes) se puede administrar junto con las vacunas antigripales (dosis normal y alta dosis) y con la vacuna de subunidades frente a herpes zóster (culebrilla).\nLas distintas vacunas deben administrarse en lugares de inyección diferentes.",
+      "fuente": "CIMA (AEMPS, España)"
+    }
+  }
+]

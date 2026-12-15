@@ -9,6 +9,11 @@ export default defineConfig({
       registerType: 'autoUpdate',
       injectRegister: 'auto',
       includeAssets: ['apple-touch-icon.png'],
+      workbox: {
+        // Incluye las dos bases completas para poder consultarlas sin conexión tras instalar la PWA.
+        globPatterns: ['**/*.{js,css,html,ico,png,svg,webmanifest,json,txt}'],
+        maximumFileSizeToCacheInBytes: 7 * 1024 * 1024
+      },
       manifest: {
         name: 'Calculadora de Dosis',
         short_name: 'Calcular Dosis',
